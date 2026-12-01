@@ -10,6 +10,9 @@ What it copies:
   ("Deploy to Pair" writes that list each time Robin uploads the site)
 - the published listener tracks and play counts (data/published.json, data/plays.json)
 - a full-size copy of every playlist cover, made from Spotify's images
+- Robin's Dropbox folder "Music Archive" (design history, plans, notes), which
+  "Deploy to Pair" leaves at music/backup/music-archive-folder.zip, into
+  "Music Archive folder/"
 
 It never deletes anything from docs/. A file that leaves the site stays here.
 The mailbox code (music/api/) is not copied: it only works on robingood.com.
@@ -22,11 +25,14 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 
 from PIL import Image
 
 SITE = "https://robingood.com/music/"
-DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+FOLDER = ROOT / "Music Archive folder"
 UA = {"User-Agent": "GGDJ-Music-Archive-mirror/2.0"}
 NOTE = '<!-- Copy of https://robingood.com/music/ kept on GitHub by Robin Good. -->\n'
 
@@ -99,6 +105,31 @@ def save_covers(overwrite):
     print(f"covers checked: {ok}, problems: {len(failed)}")
 
 
+def project_folder():
+    """Unpack music/backup/music-archive-folder.zip into "Music Archive folder/". Never deletes."""
+    try:
+        data = get(SITE + "backup/music-archive-folder.zip")
+    except Exception as e:
+        print("no Music Archive folder zip yet:", e, file=sys.stderr)
+        return []
+    changed = []
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        for info in z.infolist():
+            if info.is_dir():
+                continue
+            parts = pathlib.PurePosixPath(info.filename).parts
+            if not parts or parts[0] != "Music Archive" or ".." in parts or len(parts) < 2:
+                continue
+            out = FOLDER.joinpath(*parts[1:])
+            body = z.read(info)
+            if out.exists() and out.read_bytes() == body:
+                continue
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_bytes(body)
+            changed.append("Music Archive folder/" + "/".join(parts[1:]))
+    return changed
+
+
 def main():
     DOCS.mkdir(exist_ok=True)
     try:
@@ -137,6 +168,8 @@ def main():
         if missing:
             save_covers(overwrite=False)
             changed.append("covers")
+
+    changed += project_folder()
 
     (DOCS / ".nojekyll").write_text("")
     print(f"files on the list: {len(names)}, new or changed: {len(changed)}, problems: {len(problems)}")

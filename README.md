@@ -23,7 +23,7 @@ Robin Good's music world: the Spotify playlists, the recorded DJ sets with photo
 3. When something changed, it asks the Internet Archive (web.archive.org) to keep a copy of the main music pages.
 4. Once a month a second job saves every playlist's track list from Spotify into `docs/tracks.json`.
 
-The `Music Archive folder/` is not on the website, so the weekly job cannot fetch it. Claude uploads it from Dropbox when it changes.
+The `Music Archive folder/` is not part of the website. So each deploy also sends a zip of it (without the private parts) to robingood.com/music/backup/, a spot no page links to and search engines are told to skip. The Wednesday job unpacks it here. Nobody has to remember to upload it.
 
 You can start a copy by hand: Actions, then "Copy the music archive from robingood.com", then Run workflow.
 
