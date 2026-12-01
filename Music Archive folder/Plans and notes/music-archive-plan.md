@@ -74,10 +74,10 @@ Canvas with all rounds: claude.ai/artifact/LvBishTZicosfbtGAfzDm2
   - music-archive/index-before-artists.html (the page before the artist change)
   - music-archive/patch_artists.py and artists.json (what made the artist change)
 - **Safe twin on GitHub:** github.com/MrRobinGood/GGDJ-Music-Archive, live at mrrobingood.github.io/GGDJ-Music-Archive/. Two monthly jobs run there:
-  - **On the 1st:** it copies robingood.com/music into docs/ if the page changed, saves full-size covers, and asks web.archive.org to keep a copy.
+  - **Every Wednesday:** it copies what changed on robingood.com/music into docs/, saves full-size covers, and asks web.archive.org to keep a copy of the main music pages.
   - **On the 2nd:** it saves every playlist's track list from Spotify into docs/tracks.json. It needs no Spotify account.
   - Both jobs can be started by hand from the Actions tab.
-  - Checked 1 Dec 2026: it only copies the music home page (Spotify playlists). Last copy 26 Nov. No DJ sets, photos, influences, Listener tracks or My crate yet.
+  - Since 1 Dec 2026 the copy job runs every Wednesday and copies every file named in robingood.com/music/backup-files.txt (written by Deploy to Pair), plus data/published.json and data/plays.json. It never deletes. The repo also holds "Music Archive folder/" (the Dropbox project folder, without listener submissions, old api code or the deploy script), uploaded by Claude by hand.
 - **Podcast archive:** it stays on GitHub. A robingood.com/podcast copy is not done.
 
 ## Decided

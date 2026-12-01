@@ -37,7 +37,10 @@ Set up on 1 December 2026.
 
 - **Dropbox**: this folder, the live pages and the Version Archive are all in Dropbox, with Dropbox's own file history.
 - **GitHub twin**: github.com/MrRobinGood/GGDJ-Music-Archive, public page at mrrobingood.github.io/GGDJ-Music-Archive/
-  As of 1 Dec 2026 it holds only the Spotify playlists page (from 26 Nov), its covers and track lists. It does NOT yet hold the DJ sets, the set photos and posters, the influences page, Listener tracks, My crate, or this folder.
+  Since 1 Dec 2026 it holds a full copy of robingood.com/music (every page, set photos and videos, posters, track lists, published listener tracks, full-size covers) in docs/, and a copy of this folder in "Music Archive folder/".
+  Every Wednesday GitHub copies whatever changed on robingood.com/music. It uses music/backup-files.txt, a list of files that "Deploy to Pair" writes each time.
+  Kept off GitHub on purpose: the DJ set recordings (too big), the listener submissions (other people's names and messages), the mailbox code and the deploy script (server and email details).
+  This folder is not on the website, so GitHub can't fetch it by itself. Ask Claude to upload it again after big changes.
 
 ## How to open the site files
 
