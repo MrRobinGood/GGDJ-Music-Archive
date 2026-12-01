@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2 Flag that rides the play head</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&amp;family=Source+Serif+4:wght@400;600&amp;family=Caveat:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A8481F}a:hover{color:#7E3415}
+</style>
+</helmet>
+<div style="width:600px;min-height:640px;box-sizing:border-box;background:#F7F4EE;color:#1D1B18;font:15px/1.5 'Source Serif 4',Georgia,serif;padding:22px 24px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:800 13px 'Inter Tight',sans-serif;letter-spacing:.06em;color:#A8481F">2 · FLAG ON THE STRIP</span><span style="font:500 12px 'Inter Tight',sans-serif;color:#6B645A">the button travels with the music</span></div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">A small flag stands on the play head of the track strip. It moves along as the set plays. Tap the flag to mark that second.</span>
+<div style="background:#2A2420;color:#F3EEE6;border-radius:12px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:16px">[Set title]</span>
+<div style="position:relative;height:74px">
+<div style="position:absolute;left:41%;bottom:22px;display:flex;flex-direction:column;align-items:flex-start">
+<button aria-label="Mark this moment" style="display:flex;gap:6px;align-items:center;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:12px;background:#E7A27C;color:#1D1B18;border:0;border-radius:4px 14px 14px 4px;padding:0 10px;min-height:32px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10M2 1h7l-2 2.5L9 6H2" fill="none" stroke="#1D1B18" stroke-width="1.5"></path></svg>Mark</button>
+<div style="width:2px;height:16px;background:#E7A27C;margin-left:1px"></div>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:22px;display:flex;gap:2px">
+<div style="flex:3;background:#6E5A49"></div><div style="flex:2;background:#8A7360"></div><div style="flex:4;background:#6E5A49"></div><div style="flex:3;background:#8A7360"></div><div style="flex:2;background:#6E5A49"></div><div style="flex:3;background:#8A7360"></div><div style="flex:4;background:#6E5A49"></div>
+</div>
+</div>
+<div style="display:flex;justify-content:space-between;font-family:'Inter Tight',sans-serif;font-size:12px;color:#CFC6B8"><span>0:00</span><span>34:12</span><span>1:22:40</span></div>
+</div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">After the tap, the flag stays planted there and asks for the words, right on the strip:</span>
+<div style="background:#fff;border:1px solid #1D1B18;border-radius:10px;padding:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+<span style="font-family:'Inter Tight',sans-serif;font-weight:800;color:#A8481F">34:12</span>
+<label style="flex:1;min-width:200px;font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">What happens here? <input type="text" placeholder="three to six words" style="width:100%;box-sizing:border-box;font:15px 'Source Serif 4',serif;padding:8px;border:1px solid #DDD5C8;border-radius:6px"></label>
+<button style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:13px;background:#A8481F;color:#fff;border:0;border-radius:18px;padding:0 14px;min-height:40px">Send</button>
+</div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">Good: you mark the exact place on the music, where you see it. Weak: the strip is thin on a phone, so the flag must stay big.</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":600,"height":640}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

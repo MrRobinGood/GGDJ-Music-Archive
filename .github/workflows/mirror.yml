@@ -2,7 +2,7 @@ name: Copy the music archive from robingood.com
 
 on:
   schedule:
-    - cron: "41 9 1 * *"   # once a month, on the 1st at 09:41 UTC (16:41 in Bangkok)
+    - cron: "17 3 * * 3"   # every Wednesday at 03:17 UTC (10:17 in Bangkok)
   workflow_dispatch:
 
 permissions:
@@ -11,20 +11,24 @@ permissions:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Copy robingood.com/music and its covers, only if it changed
+      - name: Copy every music page and file from robingood.com, only what changed
         id: copy
         run: python3 scripts/mirror.py
       - name: Ask the Internet Archive to keep a copy
         if: steps.copy.outputs.changed == 'yes'
         continue-on-error: true
-        run: curl -s -o /dev/null -w "Internet Archive answered %{http_code}\n" "https://web.archive.org/save/https://robingood.com/music/"
+        run: |
+          for p in "" sets/ influences/ listeners-tracks/; do
+            curl -s -o /dev/null -m 120 -w "Internet Archive answered %{http_code} for /music/$p\n" "https://web.archive.org/save/https://robingood.com/music/$p" || true
+            sleep 20
+          done
       - name: Save the changes
         if: steps.copy.outputs.changed == 'yes'
         run: |

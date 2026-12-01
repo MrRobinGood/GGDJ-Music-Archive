@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>3 One tap, words after</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&amp;family=Source+Serif+4:wght@400;600&amp;family=Caveat:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A8481F}a:hover{color:#7E3415}
+</style>
+</helmet>
+<div style="width:600px;min-height:640px;box-sizing:border-box;background:#F7F4EE;color:#1D1B18;font:15px/1.5 'Source Serif 4',Georgia,serif;padding:22px 24px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:800 13px 'Inter Tight',sans-serif;letter-spacing:.06em;color:#A8481F">3 · ONE TAP, WORDS AFTER</span><span style="font:500 12px 'Inter Tight',sans-serif;color:#6B645A">for when you are dancing</span></div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">A big button only while the set plays. One tap marks the second. Nothing to type in the moment.</span>
+<div style="background:#2A2420;border-radius:12px;padding:18px;display:flex;flex-direction:column;align-items:center;gap:10px">
+<span style="font-family:'Inter Tight',sans-serif;font-size:13px;color:#CFC6B8">Playing · 34:12</span>
+<button style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:18px;background:#A8481F;color:#fff;border:0;border-radius:30px;padding:0 26px;min-height:56px">This is where it took off!</button>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#CFC6B8">Tap it as many times as you like</span>
+</div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">Each tap drops a small orange dot on the strip, only in this visitor's browser:</span>
+<div style="display:flex;gap:2px;height:18px;position:relative"><div style="flex:1;background:#D8CDBD"></div><div style="position:absolute;left:41%;top:-6px;width:10px;height:10px;border-radius:50%;background:#A8481F"></div><div style="position:absolute;left:63%;top:-6px;width:10px;height:10px;border-radius:50%;background:#A8481F"></div></div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">When the set ends, or when they pause, a quiet card asks:</span>
+<div style="background:#fff;border:1px solid #1D1B18;border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:'Inter Tight',sans-serif;font-weight:800">You marked 2 moments. Want to tell Robin what happened there?</span>
+<div style="display:flex;gap:8px;align-items:center"><span style="font-family:'Inter Tight',sans-serif;font-weight:700;color:#A8481F;width:48px">34:12</span><input type="text" aria-label="Words for 34:12" placeholder="three to six words" style="flex:1;font:15px 'Source Serif 4',serif;padding:8px;border:1px solid #DDD5C8;border-radius:6px"></div>
+<div style="display:flex;gap:8px;align-items:center"><span style="font-family:'Inter Tight',sans-serif;font-weight:700;color:#A8481F;width:48px">51:40</span><input type="text" aria-label="Words for 51:40" placeholder="three to six words" style="flex:1;font:15px 'Source Serif 4',serif;padding:8px;border:1px solid #DDD5C8;border-radius:6px"></div>
+<div style="display:flex;gap:8px"><button style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:13px;background:#A8481F;color:#fff;border:0;border-radius:18px;padding:0 14px;min-height:40px">Send to Robin</button><button style="font-family:'Inter Tight',sans-serif;font-size:13px;background:none;border:0;color:#6B645A;min-height:40px">Keep them just for me</button></div>
+</div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">Good: the feeling gets caught right when it happens. Weak: some people never come back to add the words.</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":600,"height":640}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

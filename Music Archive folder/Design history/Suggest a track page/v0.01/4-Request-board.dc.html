@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4 Request board</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&amp;family=Source+Serif+4:wght@400;600&amp;family=Caveat:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A8481F}a:hover{color:#7E3415}
+</style>
+</helmet>
+<div style="width:600px;min-height:620px;box-sizing:border-box;background:#F7F4EE;color:#1D1B18;font:15px/1.5 'Source Serif 4',Georgia,serif;padding:22px 24px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:800 13px 'Inter Tight',sans-serif;letter-spacing:.06em;color:#A8481F">4 · REQUEST BOARD</span><span style="font:500 12px 'Inter Tight',sans-serif;color:#6B645A">like requests passed to the DJ booth</span></div>
+<div style="background:#2A2420;color:#F3EEE6;border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:22px">Requests to the booth</span>
+<span style="color:#CFC6B8;font-size:14px">Pass me a track. I listen to every one.</span><div style="background:#F3EEE6;color:#1D1B18;border-radius:4px;padding:10px 12px;transform:rotate(-1deg);display:flex;gap:10px;align-items:center"><button aria-label="Play" style="width:40px;height:40px;flex:none;border-radius:50%;border:0;background:#A8481F;color:#fff;font-size:14px;cursor:pointer">▶</button><div style="flex:1;display:flex;flex-direction:column"><span style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px">[Artist] · [Track title]</span><span style="font-size:14px">[Why it fits, one line] <i style="color:#6B645A">([Name])</i></span></div><span style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:10px;letter-spacing:.1em;color:#fff;background:#1D1B18;border-radius:4px;padding:3px 7px">GG DJ PLAYED THIS</span></div><div style="background:#F3EEE6;color:#1D1B18;border-radius:4px;padding:10px 12px;transform:rotate(0.8deg);display:flex;gap:10px;align-items:center"><button aria-label="Play" style="width:40px;height:40px;flex:none;border-radius:50%;border:0;background:#A8481F;color:#fff;font-size:14px;cursor:pointer">▶</button><div style="flex:1;display:flex;flex-direction:column"><span style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px">[Artist] · [Track title]</span><span style="font-size:14px">[Why it fits, one line] <i style="color:#6B645A">([Name])</i></span></div></div><div style="background:#F3EEE6;color:#1D1B18;border-radius:4px;padding:10px 12px;transform:rotate(-0.4deg);display:flex;gap:10px;align-items:center"><button aria-label="Play" style="width:40px;height:40px;flex:none;border-radius:50%;border:0;background:#A8481F;color:#fff;font-size:14px;cursor:pointer">▶</button><div style="flex:1;display:flex;flex-direction:column"><span style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px">[Artist] · [Track title]</span><span style="font-size:14px">[Why it fits, one line] <i style="color:#6B645A">([Name])</i></span></div><span style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:10px;letter-spacing:.1em;color:#fff;background:#1D1B18;border-radius:4px;padding:3px 7px">GG DJ PLAYED THIS</span></div><div><button style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px;background:#A8481F;color:#fff;border:1px solid #A8481F;border-radius:22px;padding:0 18px;min-height:44px;cursor:pointer;white-space:nowrap">Pass me a track</button></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":600,"height":620}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

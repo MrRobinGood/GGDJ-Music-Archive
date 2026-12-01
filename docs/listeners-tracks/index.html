@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listener tracks · GG-DJ Music Archive · Robin Good</title>
+<meta name="description" content="Tracks that people who listen to GG DJ (Robin Good) sent him, and that he liked.">
+<link rel="canonical" href="https://robingood.com/music/listeners-tracks/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Listener tracks · GG-DJ Music Archive">
+<meta property="og:url" content="https://robingood.com/music/listeners-tracks/">
+<meta property="og:description" content="Got a cool track you'd like GG DJ to hear? Send a link.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script src="../assets/crate.js"></script>
+<style>
+:root{--paper:#F7F4EE;--ink:#1D1B18;--soft:#4A453E;--mute:#6B645A;--line:#E6DFD3;--accent:#A8481F;--wood:#2A2420;--wood2:#4A3E35;--cream:#F3EEE6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 'Source Serif 4',Georgia,serif;overflow-x:clip}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:0 max(4vw,16px)}
+.sitebar{background:#fff;border-bottom:1px solid var(--line)}
+.sitebar .wrap{max-width:1200px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:14px;padding-bottom:14px}
+.sitebar img{height:34px;width:auto;display:block}
+.sitebar nav{display:flex;flex-wrap:wrap;gap:6px 22px;font:500 15px 'Inter Tight',sans-serif}
+.sitebar nav a{color:var(--ink);text-decoration:none;padding:6px 0}
+.sitebar nav a[aria-current]{color:var(--accent);border-bottom:2px solid var(--accent)}
+.crumb{font:500 14px 'Inter Tight',sans-serif;color:var(--mute);padding-top:24px}
+.crumb a{color:var(--mute)}
+h1{font:800 clamp(32px,5vw,48px)/1.05 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:12px 0 10px}
+.intro{font-size:19px;color:var(--soft);margin:0 0 6px;max-width:680px}
+.label{font:700 13px 'Inter Tight',sans-serif;letter-spacing:.06em;color:var(--accent);margin:30px 0 12px}
+.big{font:700 15px 'Inter Tight',sans-serif;background:var(--accent);color:#fff;border:0;border-radius:24px;padding:0 22px;min-height:48px;cursor:pointer;margin-top:16px}
+.big[aria-expanded=true]{background:var(--wood)}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:16px}
+.box form{display:flex;flex-direction:column;gap:12px}
+.box label{font:500 13px 'Inter Tight',sans-serif;color:var(--soft);display:flex;flex-direction:column;gap:4px}
+.box input{font:16px/1.4 'Source Serif 4',serif;border:1px solid #DDD5C8;border-radius:6px;padding:10px 11px;background:#fff;color:var(--ink);min-height:44px}
+.found{display:flex;gap:12px;align-items:center;background:var(--paper);border-radius:8px;padding:10px}
+.found img{width:72px;height:54px;object-fit:cover;border-radius:4px;flex:none;background:var(--wood)}
+.found b{font:700 15px 'Inter Tight',sans-serif;display:block}
+.found button,.lnk{background:none;border:0;padding:0;font:500 13px 'Inter Tight',sans-serif;color:var(--accent);text-decoration:underline;cursor:pointer}
+.two{display:flex;gap:10px;flex-wrap:wrap}.two label{flex:1 1 200px}
+.send{font:700 15px 'Inter Tight',sans-serif;background:var(--accent);color:#fff;border:0;border-radius:22px;padding:0 20px;min-height:44px;cursor:pointer;align-self:flex-start}
+.send:disabled{opacity:.6;cursor:wait}
+.note{margin:0;font:500 13px 'Inter Tight',sans-serif;color:var(--mute)}
+.note.err{color:var(--accent)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px}
+.top5{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.top5 ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.top5 li{display:flex;gap:12px;align-items:center;font:700 15px 'Inter Tight',sans-serif}
+.top5 .n{font:800 22px 'Inter Tight',sans-serif;color:var(--accent);width:26px}
+.top5 .c{margin-left:auto;font-weight:500;font-size:13px;color:var(--mute);white-space:nowrap}
+.list{display:flex;flex-direction:column;gap:10px}
+.row{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.rtop{display:flex;gap:14px;align-items:center}
+.th{position:relative;width:120px;aspect-ratio:16/10;flex:none;border:0;padding:0;border-radius:6px;overflow:hidden;background:var(--wood);cursor:pointer}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th b{position:absolute;inset:0;margin:auto;width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;font:16px/42px sans-serif;text-align:center}
+.tx{display:flex;flex-direction:column;gap:3px;flex:1}
+.tx .t{font:700 17px/1.25 'Inter Tight',sans-serif}
+.tx .a{font:500 15px 'Inter Tight',sans-serif;color:var(--soft)}
+.tx q{font-style:italic}
+.tx .by{font:500 13px 'Inter Tight',sans-serif;color:var(--mute)}
+.tx .rep{font-size:15px;color:var(--soft)}
+.badge{display:inline-block;font:800 10px 'Inter Tight',sans-serif;letter-spacing:.1em;color:#fff;background:var(--ink);border-radius:4px;padding:3px 7px;vertical-align:middle;margin-left:6px}
+.player{width:100%;border:0;border-radius:8px;background:#000;display:block}
+.player.sq{aspect-ratio:16/9}.player.sp{height:152px;background:none}.player.sc{height:166px;background:none}.player.mc{height:120px;background:none}
+.empty{border:1px dashed #BFB3A2;border-radius:12px;padding:18px;color:var(--soft)}
+footer{border-top:1px solid #DDD5C8;margin-top:48px;padding:20px 0 40px;font:500 13px 'Inter Tight',sans-serif;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:560px){.th{width:96px}.tx .t{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="wrap"><a href="https://robingood.com/" aria-label="Robin Good homepage"><img src="../assets/wordmark.svg" alt="Robin Good"></a><nav aria-label="Main navigation"><a href="https://robingood.com/key-ideas/">Key Ideas</a><a href="https://robingood.com/interviews-talks-presentations/">Interviews &amp; Presentations</a><a href="https://robingood.com/tools/">Tools</a><a href="../" aria-current="page">Music</a><a href="https://robingood.com/it/podcast/">Podcast</a></nav></div></div>
+<main class="wrap">
+<div class="crumb"><a href="../">GG-DJ Music Archive</a> › Listener tracks</div>
+<h1>Listener tracks</h1>
+<p class="intro">Tracks that people who listen to my music sent me. I listen to every one, and the ones I like end up here.</p>
+<p class="intro" id="fresh">This shelf just opened. The first picks are mine and a few friends'. Yours could be next.</p>
+<button class="big" id="open" aria-expanded="false" aria-controls="send">Send me a track</button>
+<div class="box" id="send" hidden>
+<form id="f" novalidate>
+<label>Paste the link to the track (YouTube, Spotify, SoundCloud or Mixcloud)<input name="link" id="link" type="url" inputmode="url" autocomplete="off" placeholder="https://"></label>
+<div class="found" id="found" hidden><img alt="" id="fimg"><div><b id="ft"></b><span id="fa" style="font:500 14px 'Inter Tight',sans-serif;color:var(--soft)"></span><br><button type="button" id="fix">Not right? Fix it</button></div></div>
+<div class="two" id="manual" hidden><label>Artist<input name="artist" maxlength="120"></label><label>Title<input name="title" maxlength="120"></label></div>
+<label>Why do you like it? One line, if you want<input name="text" maxlength="200"></label>
+<label>Your name, or leave it empty for "anonymous"<input name="name" maxlength="60" autocomplete="name"></label>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="send" type="submit">Send it to me</button>
+<p class="note" id="st" role="status">I'll check it out, and if I like it, it shows up here within 24 hours.</p>
+</form>
+</div>
+<div id="top"></div>
+<p class="label" id="lh">ALL THE TRACKS, NEWEST FIRST</p>
+<div class="list" id="list"><p class="note">Loading…</p></div>
+<footer><span>GG-DJ Music Archive · Robin Good · Version 0.49</span><span>Every track plays from where it lives: YouTube, Spotify, SoundCloud or Mixcloud.</span></footer>
+</main>
+<script>
+(function(){
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const P=new URLSearchParams(location.search);const FROM=(P.get('from')||'').slice(0,120);
+let ITEMS=[],COUNTS={};
+const played={};
+function row(x,k){
+  return '<article class="row" id="t-'+esc(x.id)+'"><div class="rtop"><button class="th" data-k="'+k+'" aria-label="Play '+esc(x.title)+'">'+(x.thumb?'<img loading="lazy" alt="" src="'+esc(x.thumb)+'">':'')+'<b aria-hidden="true">▶</b></button>'+
+   '<div class="tx"><span class="t">'+esc(x.title)+(x.played?'<span class="badge">GG DJ PLAYED THIS</span>':'')+'</span>'+(x.artist?'<span class="a">'+esc(x.artist)+'</span>':'')+
+   (x.text?'<q>'+esc(x.text)+'</q>':'')+'<span class="by">Sent by '+esc(x.name||'anonymous')+'</span>'+(x.reply?'<span class="rep"><b>GG DJ:</b> '+esc(x.reply)+'</span>':'')+'</div>'+(window.Crate?Crate.btn({k:'lt',id:x.id,t:x.title,s:x.artist||'',c:x.thumb||'',e:x.embed||''}):'')+'</div></article>';
+}
+function play(k){
+  const x=ITEMS[k];if(!x)return;const el=$('t-'+x.id);if(!el||el.querySelector('iframe'))return;
+  const cls={youtube:'sq',spotify:'sp',soundcloud:'sc',mixcloud:'mc'}[x.kind]||'sq';
+  if(x.embed){el.insertAdjacentHTML('beforeend','<iframe class="player '+cls+'" title="Player for '+esc(x.title)+'" src="'+esc(x.embed)+'" allow="autoplay; encrypted-media; clipboard-write; fullscreen; picture-in-picture" loading="lazy"></iframe>');}
+  else{window.open(x.link,'_blank','noopener');}
+  if(!played[x.id]){played[x.id]=1;const fd=new FormData();fd.append('id',x.id);fetch('../api/play.php',{method:'POST',body:fd}).catch(()=>{});}
+}
+function draw(){
+  $('fresh').hidden=ITEMS.length>=12;
+  const tot=Object.values(COUNTS).reduce((a,b)=>a+b,0);
+  const ranked=ITEMS.map((x,k)=>({x,k,c:COUNTS[x.id]||0})).filter(o=>o.c>0).sort((a,b)=>b.c-a.c).slice(0,5);
+  $('top').innerHTML=(tot>=10&&ranked.length>=5)?'<p class="label">MOST PLAYED ON THIS PAGE</p><div class="top5"><ol>'+ranked.map((o,i)=>'<li><span class="n">'+(i+1)+'</span><button class="lnk" data-go="'+o.k+'" style="font:700 15px Inter Tight,sans-serif;text-decoration:none;color:var(--ink);text-align:left">'+esc(o.x.title)+(o.x.artist?' · '+esc(o.x.artist):'')+'</button><span class="c">'+o.c+(o.c===1?' play':' plays')+'</span></li>').join('')+'</ol></div>':'';
+  $('list').innerHTML=ITEMS.length?ITEMS.map(row).join(''):'<div class="empty">Nothing here yet. <button class="lnk" id="first">Be the first to send me a track.</button></div>';
+  document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>play(+b.dataset.k));
+  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const x=ITEMS[+b.dataset.go];$('t-'+x.id).scrollIntoView({behavior:'smooth',block:'center'});play(+b.dataset.go);});
+  const fb=$('first');if(fb)fb.onclick=()=>toggle(true);
+  if(/^#t-/.test(location.hash)){const el=document.getElementById(location.hash.slice(1));if(el){el.scrollIntoView({block:'center'});el.style.outline='2px solid var(--accent)';}}
+}
+Promise.all([
+  fetch('../data/published.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})),
+  fetch('../data/plays.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
+]).then(([p,c])=>{ITEMS=(p.items||[]).filter(x=>x.type==='track');COUNTS=c||{};draw();});
+
+// The form
+const box=$('send'),ob=$('open'),f=$('f'),st=$('st'),link=$('link'),bt=f.querySelector('.send');
+const say=(t,bad)=>{st.textContent=t;st.classList.toggle('err',!!bad);};
+function toggle(on){box.hidden=!on;ob.setAttribute('aria-expanded',on);if(on){box.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>link.focus(),300);}}
+ob.onclick=()=>toggle(box.hidden);
+if(location.hash==='#send')toggle(true);
+let lt=0,last='';
+function look(){const u=link.value.trim();if(u===last)return;last=u;$('found').hidden=true;
+  if(!/^https?:\/\//i.test(u))return;
+  fetch('../api/lookup.php?url='+encodeURIComponent(u)).then(r=>r.json()).then(j=>{
+    if(link.value.trim()!==u)return;
+    if(j.ok){$('ft').textContent=j.title;$('fa').textContent=j.artist||'';$('fimg').src=j.thumb||'';$('fimg').hidden=!j.thumb;$('found').hidden=false;say("I'll check it out, and if I like it, it shows up here within 24 hours.");}
+    else if(j.message){say(j.message,1);}
+    else{$('manual').hidden=false;say('I could not read the track name from that link. You can type it below, or just send it.');}
+  }).catch(()=>{});}
+link.addEventListener('input',()=>{clearTimeout(lt);lt=setTimeout(look,500);});
+link.addEventListener('paste',()=>setTimeout(look,50));
+$('fix').onclick=()=>{$('manual').hidden=false;f.artist.value=$('fa').textContent;f.title.value=$('ft').textContent;f.title.focus();};
+f.onsubmit=e=>{e.preventDefault();
+  if(!/^https?:\/\//i.test(link.value.trim())){say('Please paste the link to the track first.',1);link.focus();return;}
+  const fd=new FormData(f);fd.append('type','track');if(FROM)fd.append('from',FROM);
+  if($('manual').hidden){fd.set('artist','');fd.set('title','');}
+  bt.disabled=true;say('Sending…');
+  fetch('../api/submit.php',{method:'POST',headers:{Accept:'application/json'},body:fd})
+   .then(r=>r.json().catch(()=>({ok:false,message:'Something went wrong. Please try again later.'})))
+   .then(j=>{if(j.ok){box.innerHTML='<h2 style="margin:0 0 6px;font:800 22px Inter Tight,sans-serif">Thank you.</h2><p style="margin:0">I\'ll check it out, and if I like it, it shows up here within 24 hours.</p>';ob.hidden=true;}
+     else{bt.disabled=false;say(j.message||'Something went wrong. Please try again.',1);}})
+   .catch(()=>{bt.disabled=false;say('No connection. Please try again.',1);});};
+})();
+</script>
+</body>
+</html>

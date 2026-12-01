@@ -1,0 +1,24 @@
+{
+ "v": 3,
+ "createdOnFiles": {"v": 1, "at": "2026-12-01T12:10:00Z"},
+ "title": "\"Mark this moment\", rough options v0.01",
+ "launch": {"view": "canvas"},
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {"x": 0, "y": 0, "w": 600, "h": 640, "title": "1 Pill under the player"},
+  "Flag-on-strip.dc.html": {"x": 680, "y": 0, "w": 600, "h": 640, "title": "2 Flag that rides the play head"},
+  "One-tap.dc.html": {"x": 1360, "y": 0, "w": 600, "h": 640, "title": "3 One tap, words after"},
+  "Phone-sheet.dc.html": {"x": 2040, "y": 0, "w": 600, "h": 640, "title": "4 On a phone"},
+  "Ticks.dc.html": {"x": 0, "y": 860, "w": 600, "h": 640, "title": "5 Ticks above the track strip"},
+  "In-tracklist.dc.html": {"x": 680, "y": 860, "w": 600, "h": 640, "title": "6 Moments inside the track list"},
+  "Handwritten.dc.html": {"x": 1360, "y": 860, "w": 600, "h": 640, "title": "7 Handwritten notes by the poster"},
+  "Peaks.dc.html": {"x": 2040, "y": 860, "w": 600, "h": 640, "title": "8 Where people marked most"},
+  "Mine-and-theirs.dc.html": {"x": 0, "y": 1720, "w": 600, "h": 640, "title": "9 My marks and theirs"},
+  "Around.dc.html": {"x": 680, "y": 1720, "w": 600, "h": 640, "title": "10 Set list card and your email"}
+ },
+ "order": ["Main.dc.html", "Flag-on-strip.dc.html", "One-tap.dc.html", "Phone-sheet.dc.html", "Ticks.dc.html", "In-tracklist.dc.html", "Handwritten.dc.html", "Peaks.dc.html", "Mine-and-theirs.dc.html", "Around.dc.html"],
+ "notes": {
+  "t1": {"x": 0, "y": -260, "text": "\"Mark this moment\": 4 ways to mark (top row), 4 ways to show the marks (middle), 2 extras (bottom)", "kind": "title1", "maxW": 2640}
+ },
+ "designSystems": []
+}

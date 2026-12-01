@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-01T06:05:00Z"
+ },
+ "title": "\"Suggest a track\" page, rough options v0.01",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 620,
+   "title": "1 Crate rows"
+  },
+  "Card-wall.dc.html": {
+   "x": 680,
+   "y": 0,
+   "w": 600,
+   "h": 620,
+   "title": "2 Card wall"
+  },
+  "Liner-notes.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 600,
+   "h": 620,
+   "title": "3 Liner notes"
+  },
+  "Request-board.dc.html": {
+   "x": 0,
+   "y": 860,
+   "w": 600,
+   "h": 620,
+   "title": "4 Request board"
+  },
+  "Two-shelves.dc.html": {
+   "x": 680,
+   "y": 860,
+   "w": 600,
+   "h": 720,
+   "title": "5 Two shelves"
+  },
+  "Top-five.dc.html": {
+   "x": 1360,
+   "y": 860,
+   "w": 600,
+   "h": 620,
+   "title": "6 Most played on top"
+  },
+  "Mixtape.dc.html": {
+   "x": 0,
+   "y": 1720,
+   "w": 600,
+   "h": 620,
+   "title": "7 Mixtape"
+  },
+  "By-set.dc.html": {
+   "x": 680,
+   "y": 1720,
+   "w": 600,
+   "h": 620,
+   "title": "8 Grouped by set"
+  },
+  "Invite-line.dc.html": {
+   "x": 1360,
+   "y": 1720,
+   "w": 600,
+   "h": 640,
+   "title": "9 The invitation on other pages"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Card-wall.dc.html",
+  "Liner-notes.dc.html",
+  "Request-board.dc.html",
+  "Two-shelves.dc.html",
+  "Top-five.dc.html",
+  "Mixtape.dc.html",
+  "By-set.dc.html",
+  "Invite-line.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "\"Suggest a track\": 8 page options + the invitation",
+   "kind": "title1",
+   "maxW": 1960
+  }
+ },
+ "designSystems": []
+}

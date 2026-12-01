@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4 Button by the player</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&amp;family=Source+Serif+4:wght@400;600&amp;family=Caveat:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A8481F}a:hover{color:#7E3415}
+</style>
+</helmet>
+<div style="width:600px;min-height:560px;box-sizing:border-box;background:#F7F4EE;color:#1D1B18;font:15px/1.5 'Source Serif 4',Georgia,serif;padding:22px 24px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:800 13px 'Inter Tight',sans-serif;letter-spacing:.06em;color:#A8481F">4 · BUTTON BY THE PLAYER</span><span style="font:500 12px 'Inter Tight',sans-serif;color:#6B645A">next to the play controls</span></div>
+<div style="display:flex;gap:14px"><div style="width:150px;height:150px;background:#2A2420;border-radius:8px;flex:none"></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:10px"><div style="height:44px;background:#fff;border:1px solid #E6DFD3;border-radius:8px;display:flex;align-items:center;gap:10px;padding:0 12px"><span style="width:26px;height:26px;border-radius:50%;background:#A8481F"></span><span style="flex:1;height:6px;background:#E6DFD3;border-radius:3px"></span></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px;background:#A8481F;color:#fff;border:1px solid #A8481F;border-radius:22px;padding:0 18px;min-height:44px;cursor:pointer">Carry on from 47:31</button><button style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px;background:#fff;color:#1D1B18;border:1px solid #A8481F;border-radius:22px;padding:0 18px;min-height:44px;cursor:pointer">I was there</button></div></div></div>
+<div style="background:#fff;border:1px solid #E6DFD3;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px">
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">Opens when “I was there” is pressed</span>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label style="font-family:'Inter Tight',sans-serif;font-size:13px;color:#4A453E">Your name, or leave empty for "anonymous"<input style="display:block;width:100%;box-sizing:border-box;margin-top:4px;min-height:40px;border:1px solid #DDD5C8;border-radius:6px;background:#fff"></label>
+<label style="font-family:'Inter Tight',sans-serif;font-size:13px;color:#4A453E">What do you remember?<textarea style="display:block;width:100%;box-sizing:border-box;margin-top:4px;height:54px;border:1px solid #DDD5C8;border-radius:6px;background:#fff"></textarea></label>
+<div style="display:flex;gap:10px;align-items:center"><button style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px;background:#A8481F;color:#fff;border:1px solid #A8481F;border-radius:22px;padding:0 18px;min-height:44px;cursor:pointer">Send it to me</button><button style="font-family:'Inter Tight',sans-serif;font-size:14px;background:none;border:1px dashed #A8481F;color:#A8481F;border-radius:22px;padding:0 16px;min-height:44px">+ Add a photo or video</button></div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">I read everything before it goes up.</span>
+</div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":600,"height":560}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

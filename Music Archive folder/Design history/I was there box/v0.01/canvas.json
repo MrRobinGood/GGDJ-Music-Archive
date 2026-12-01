@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-01T04:25:00Z"
+ },
+ "title": "\"I was there\" box, rough options v0.01",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 460,
+   "title": "1 Quiet line"
+  },
+  "Open-card.dc.html": {
+   "x": 680,
+   "y": 0,
+   "w": 600,
+   "h": 600,
+   "title": "2 Open card"
+  },
+  "Photo-slot.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 600,
+   "h": 460,
+   "title": "3 Empty photo frame"
+  },
+  "Player-button.dc.html": {
+   "x": 2040,
+   "y": 0,
+   "w": 600,
+   "h": 560,
+   "title": "4 Button by the player"
+  },
+  "Ticket.dc.html": {
+   "x": 0,
+   "y": 720,
+   "w": 600,
+   "h": 460,
+   "title": "5 Ticket stub"
+  },
+  "Who-was-there.dc.html": {
+   "x": 680,
+   "y": 720,
+   "w": 600,
+   "h": 460,
+   "title": "6 Right column, under the tracks"
+  },
+  "Guestbook.dc.html": {
+   "x": 1360,
+   "y": 720,
+   "w": 600,
+   "h": 480,
+   "title": "7 Guestbook"
+  },
+  "Names.dc.html": {
+   "x": 2040,
+   "y": 720,
+   "w": 600,
+   "h": 480,
+   "title": "8 Names strip"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Open-card.dc.html",
+  "Photo-slot.dc.html",
+  "Player-button.dc.html",
+  "Ticket.dc.html",
+  "Who-was-there.dc.html",
+  "Guestbook.dc.html",
+  "Names.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "\"I was there\" on a set page: 8 rough options",
+   "kind": "title1",
+   "maxW": 2600
+  }
+ },
+ "designSystems": []
+}

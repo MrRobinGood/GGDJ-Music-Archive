@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My Musical Influences Timeline</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&amp;family=Source+Serif+4:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F4EE}
+a{color:#A8481F}a:hover{color:#7E3415}
+</style>
+</helmet>
+<div style="background:#F7F4EE;color:#1D1B18;font-family:'Inter Tight',sans-serif;min-height:1300px">
+<div style="max-width:1100px;margin:0 auto;padding:36px 24px 60px;display:flex;flex-direction:column;gap:18px">
+<div style="font-size:14px;color:#6B645A">GG-DJ Music Archive › {{pageTitle}}</div>
+<h1 style="margin:0;font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1.05">{{pageTitle}}</h1>
+<p style="margin:0;max-width:680px;font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.5;color:#4A453E">The music that shaped my ears, from my father's records to the sets I play today. Orange marks the times I was the one playing it for others.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px" role="group" aria-label="Choose a view">
+<button onClick="{{showRiver}}" aria-pressed="{{isRiver}}" style="{{tabRiver}}">River</button>
+<button onClick="{{showShelf}}" aria-pressed="{{isShelf}}" style="{{tabShelf}}">Shelf</button>
+<button onClick="{{showList}}" aria-pressed="{{isList}}" style="{{tabList}}">Every artist</button>
+</div>
+<sc-if value="{{byTime}}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#6B645A">JUMP TO A TIME · EACH BLOCK AS LONG AS IT LASTED</span>
+<div style="display:flex;gap:2px;height:30px">
+<sc-for list="{{periods}}" as="p" hint-placeholder-count="12">
+<a href="#p{{p.n}}" title="{{p.years}} · {{p.name}}" aria-label="Jump to {{p.name}}" style="{{p.jumpStyle}}"></a>
+</sc-for>
+</div>
+<div style="display:flex;justify-content:space-between;font-size:11px;color:#6B645A"><span>1958</span><span>1970</span><span>1980</span><span>1990</span><span>2000</span><span>2010</span><span>today</span></div>
+</div>
+</sc-if>
+
+<sc-if value="{{isRiver}}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:0;margin-top:8px">
+<sc-for list="{{periods}}" as="p" hint-placeholder-count="12">
+<div id="p{{p.n}}" style="display:grid;grid-template-columns:110px 28px minmax(0,1fr);gap:14px;align-items:stretch">
+<div style="text-align:right;padding:14px 0"><div style="font-size:17px;font-weight:800">{{p.years}}</div><div style="font-size:12px;color:#6B645A">age {{p.age}}</div></div>
+<div style="display:flex;justify-content:center;background:linear-gradient(#1D1B18,#1D1B18) center/2px 100% no-repeat"><div style="{{p.dotStyle}}"></div></div>
+<div style="padding:14px 0;border-bottom:1px solid #E6DFD3"><div style="font-size:19px;font-weight:800">{{p.name}}</div><div style="font-size:14px;line-height:1.45;color:#4A453E;margin-top:3px">{{p.short}}</div></div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{isShelf}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:5px;margin-top:8px;background:#2A2420;padding:22px 20px;border-radius:8px">
+<span style="font-size:12px;color:#CFC6B8;font-family:'Source Serif 4',Georgia,serif;font-style:italic;margin-bottom:8px">Each time of my life lies on the shelf like a record. The longer it lasted, the longer the spine. Click one to open it.</span>
+<sc-for list="{{periods}}" as="p" hint-placeholder-count="12">
+<div id="p{{p.n}}" style="display:flex;flex-direction:column;gap:0">
+<button onClick="{{p.toggle}}" aria-expanded="{{p.isOpen}}" style="{{p.spineStyle}}"><span style="font-size:15px;font-weight:800">{{p.name}}</span><span style="font-size:12px;color:#E7A27C;white-space:nowrap">{{p.years}}</span></button>
+<sc-if value="{{p.isOpen}}" hint-placeholder-val="{{ false }}">
+<div style="background:#F3EEE6;color:#1D1B18;border-radius:0 0 4px 4px;padding:14px 18px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:12px;color:#6B645A">{{p.years}} · age {{p.age}}</span>
+<div style="display:flex;flex-wrap:wrap;gap:18px 36px">
+<sc-for list="{{p.groups}}" as="g" hint-placeholder-count="2">
+<div style="min-width:180px"><div style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#A8481F;margin-bottom:4px">{{g.label}}</div><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.6"><sc-for list="{{g.names}}" as="a" hint-placeholder-count="3"><li>{{a}}</li></sc-for></ul></div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</div>
+</sc-for>
+<div style="height:10px;background:#6B5446;border-radius:2px;margin-top:6px"></div>
+</div>
+</sc-if>
+
+<sc-if value="{{isList}}" hint-placeholder-val="{{ false }}">
+
+<div style="{{listBox}}">
+<sc-for list="{{styles}}" as="st" hint-placeholder-count="11">
+<section id="s{{st.n}}" style="{{st.boxStyle}}">
+<h2 style="margin:0;font-size:38px;font-weight:500;letter-spacing:-.015em;line-height:1.1">{{st.name}}</h2>
+<ul style="margin:12px 0 0;padding-left:20px;columns:220px 4;column-gap:32px;font-size:16px;line-height:1.7">
+<sc-for list="{{st.names}}" as="a" hint-placeholder-count="6"><li style="break-inside:avoid">{{a}}</li></sc-for>
+</ul>
+</section>
+</sc-for>
+</div>
+</sc-if>
+
+<p style="margin:12px 0 0;font-size:13px;color:#6B645A">Remember a name I left out? It gets added here as I remember. · GG-DJ Music Archive · Robin Good</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"listDark":{"editor":"boolean","default":false},"startView":{"editor":"enum","options":["river","shelf","list"],"default":"list"},"$preview":{"width":1280,"height":1300}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { view: (p && p.startView) || 'list', open: 3 }; }
+  renderVals() {
+    const D = [
+      ['1958–66','1–9',1958,1966,'My Child Ears at Home: My Father’s Music',0,[['At home',["My father’s classical records"]],['Italian band and easy listening',['Fanfara dei Bersaglieri','Fausto Papetti']]]],
+      ['1966–68','9–11',1966,1968,'On Music Cassettes',0,[['Pop and folk',['The Beatles','Simon & Garfunkel']]]],
+      ['1968–70','11–13',1968,1970,'My First Records',0,[['Songwriters',['Burt Bacharach','Lucio Battisti']]]],
+      ['1970–72','13–15',1970,1972,'Teenage Years',0,[['Pop and rock',['Bee Gees','Elton John','David Bowie']],['Soul and Funk',['James Brown']]]],
+      ['1971–74','14–17',1971,1974,'Private Party DJ',1,[['Soul and funk',['Manu Dibango','Isaac Hayes','The O’Jays','Stevie Wonder','Kool & the Gang','Love Unlimited Orchestra']],['First dance hits',['Hues Corporation','George McCrae','Carl Douglas']]]],
+      ['1973–75','16–18',1973,1975,'Country and Rock Influences',0,[['Country rock',['Neil Young','Creedence Clearwater Revival']],['Rock',['Pink Floyd']]]],
+      ['1976–77','19–20',1976,1977,'GGinternational Radio DJ',1,[['Philly soul and orchestras',['Barry White','Love Unlimited Orchestra','The O’Jays','MFSB']],['Jazz funk',['Eumir Deodato','Lonnie Liston Smith','Roy Ayers']],['Blue-eyed soul',['Boz Scaggs']]]],
+      ['1977–84','20–27',1977,1984,'Disco and Funky Ears',0,[['Disco',['Chic','Bee Gees','Donna Summer','Sister Sledge','The Ritchie Family']],['Funk',['Earth, Wind & Fire','Kool & the Gang','The Gap Band','Shalamar']],['Pop soul',['Michael Jackson','George Benson']]]],
+      ['1984–89','27–32',1984,1989,'Fusion and Jazz Funk',0,[['Fusion',['Yellowjackets']],['Jazz funk',['Incognito']],['Funk pop',['Prince']]]],
+      ['1990–2000','33–43',1990,2000,'House and Chill Out',0,[['House',['Miguel Migs']],['Chill out CDs',['Café del Mar','Buddha Bar','Hed Kandy']],['Jazz funk pop',['Level 42']]]],
+      ['2000–15','43–58',2000,2015,'Deep House and Soulful',0,[['Deep and Soulful House',['Kerri Chandler','Louie Vega','Masters At Work','Joey Negro','The Sunburst Band','Ralf GUM']],['Jazzy deep house',['Jimpster','Atjazz']],['Downtempo and nu jazz',['St Germain','Bonobo']]]],
+      ['2015–21','58–64',2015,2021,'New Jazz and Groove',0,[['New Jazz',['Tom Misch','Snarky Puppy','Yussef Dayes']]]],
+      ['2021 on','64 on',2021,2026,'GG DJ',1,[['Jazzy and Organic House',['Felipe Gordon','Cody Currie','Crackazat','Folamour','Bellaire','Jo Paciello','Raffaele Ciavolino','Daisuke Miyamoto']],['Nu Disco and Funky House',['Fouk','Angelo Ferreri','Hotmood','Ministry of Funk','Scruscru','Makito','Marc Cotterell','Junktion','Pinto','Kraak & Smaak']],['Soulful and deep',['Ross Couch','Babs Presents',"Mo’ Cream",'Frank Roger','Eric Kupper','Col Lawton']],['Jackin’ and Club House',['Jamie Jones','David Penn','Kevin McKay','Rick Silva','Scott Diaz','Grant Nelson','The Shapeshifters','Art of Tones','Tuccillo','Saison','T. Markakis','Luis Radio']],['Jazz funk bands',['Down to the Bone',"Mo’ Horizons",'Schmoov!']]]]
+    ];
+    const S = [["Classical Symphonic & Opera", ["Dvořák", "Wagner", "Mussorgsky", "Beethoven", "Verdi", "Puccini"]], ["Italian Culture", ["Fanfara dei Bersaglieri"]], ["Italian Pop ’60s–’70s", ["Lucio Battisti", "Mina", "Little Tony", "Adriano Celentano", "Equipe 84", "Fred Bongusto", "Gino Paoli", "Patty Pravo"]], ["Pop Songwriters", ["The Beatles", "Simon & Garfunkel", "Cat Stevens"]], ["Instrumental, Orchestral Pop, Easy Listening", ["Fausto Papetti", "Burt Bacharach"]], ["Pop", ["Bee Gees", "Elton John", "David Bowie", "Lou Reed"]], ["Rock", ["Neil Young", "Creedence Clearwater Revival", "Deep Purple", "Pink Floyd"]], ["Early Disco", ["The Ritchie Family", "KC and the Sunshine Band", "Hues Corporation", "George McCrae", "Silver Convention", "Timmy Thomas", "Van McCoy", "Gloria Gaynor"]], ["Philly Sound", ["MFSB", "Salsoul Orchestra", "The O’Jays", "Harold Melvin & the Blue Notes", "Billy Paul", "The Three Degrees", "The Intruders", "Lou Rawls", "The Trammps", "The Jones Girls", "Tavares"]], ["Soul and R&B", [["James Brown", "Curtis Mayfield", "Isaac Hayes", "Marvin Gaye", "Stevie Wonder"], ["Chaka Khan", "Diana Ross", "Anita Baker", "Teena Marie"], ["Michael Jackson", "Prince", "Donald Fagen · Steely Dan", "Chicago"]]], ["Disco", ["Barry White", "Love Unlimited Orchestra", "Chic", "Donna Summer", "Sister Sledge"]], ["Funk", ["Average White Band", "Parliament-Funkadelic", "Commodores", "Kool & the Gang", "Heatwave", "Earth, Wind & Fire", "Tower of Power", "Rick James"]], ["Soul Jazz", ["Eumir Deodato", "Lonnie Liston Smith", "The Crusaders", "Roy Ayers", "George Benson", "George Duke"]], ["Fusion", ["Caldera", "Yellowjackets", "Bob James", "Ramsey Lewis", "Joe Sample", "Larry Carlton", "Pat Metheny", "Michael Franks", "Al Jarreau"]], ["Neo Soul", ["Pino Daniele", "George Michael", "Incognito", "Level 42", "Down to the Bone"]], ["Chill Out and Downtempo", ["Café del Mar", "Buddha Bar", "Hed Kandy", "St Germain"]], ["New Jazz", ["Tom Misch", "Snarky Puppy", "Yussef Dayes"]], ["House: Deep and Soulful", ["Miguel Migs", "Frankie Knuckles", "Kerri Chandler", "Louie Vega", "Masters At Work", "Joey Negro", "The Sunburst Band", "Ralf GUM", "Jimpster", "Atjazz", "Ross Couch", "Babs Presents", "Mo’ Cream", "Frank Roger", "Eric Kupper", "Col Lawton", "Crackazat", "Mo’ Horizons", "Schmoov!", "Felipe Gordon", "Cody Currie", "Folamour", "Bellaire", "Jo Paciello", "Raffaele Ciavolino", "Daisuke Miyamoto", "Fouk", "Angelo Ferreri", "Hotmood", "Ministry of Funk", "Scruscru", "Makito", "Marc Cotterell", "Junktion", "Pinto", "Kraak & Smaak", "Jamie Jones", "David Penn", "Kevin McKay", "Rick Silva", "Scott Diaz", "Grant Nelson", "The Shapeshifters", "Art of Tones", "Tuccillo", "Saison", "T. Markakis", "Luis Radio"]]];
+    const dark = this.props.listDark ?? false;
+    const styles = S.map((x, i) => ({ n: i, name: x[0], names: x[1], count: [].concat(...(Array.isArray(x[1][0]) ? x[1] : [x[1]])).length, names: [].concat(...(Array.isArray(x[1][0]) ? x[1] : [x[1]])),
+      boxStyle: 'padding:28px 28px 30px;' + (i ? 'border-top:1px solid ' + (dark ? '#4A3E35' : '#E6DFD3') + ';' : ''),
+      countStyle: 'font-size:14px;font-weight:700;margin-top:4px;color:' + (i % 2 ? '#A8481F' : '#E7A27C'),
+      btnStyle: 'display:flex;align-items:center;min-height:52px;padding:10px 14px;font-size:15px;font-weight:800;text-decoration:none;border-right:1px solid #1D1B18;border-bottom:1px solid #1D1B18;' + (i % 2 ? 'background:#F7F4EE;color:#1D1B18' : 'background:#1D1B18;color:#F3EEE6') }));
+    const v = this.state.view, open = this.state.open;
+    const tab = on => 'font:700 15px Inter Tight,sans-serif;min-height:44px;padding:0 20px;border-radius:22px;cursor:pointer;border:1px solid ' + (on ? '#1D1B18;background:#1D1B18;color:#F3EEE6' : '#DDD5C8;background:#fff;color:#1D1B18');
+    const periods = D.map((d, i) => {
+      const [years, age, s, e, name, played, groups] = d;
+      const len = Math.max(e - s, 1), all = groups.flatMap(g => g[1]);
+      const isOpen = open === i;
+      return {
+        n: i, years, age, name, played,
+        short: all.join(' · '),
+        groups: groups.map(g => ({ label: g[0].toUpperCase(), names: g[1] })),
+        jumpStyle: 'display:block;flex-grow:' + len + ';flex-basis:0;min-width:6px;border-radius:2px;background:' + (played ? '#A8481F' : (i % 2 ? '#B9A88F' : '#8F7C64')),
+        dotStyle: 'width:14px;height:14px;border-radius:50%;margin-top:20px;background:' + (played ? '#A8481F' : '#1D1B18') + ';box-shadow:0 0 0 4px #F7F4EE',
+        yearStyle: 'font-size:22px;font-weight:800;color:' + (played ? '#A8481F' : '#1D1B18'),
+        spineStyle: 'all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;padding:8px 14px;color:#F3EEE6;border-radius:' + (isOpen ? '4px 4px 0 0' : '4px') + ';width:' + Math.min(100, 38 + len * 4) + '%;background:' + (played ? '#7E3415' : ['#3B312A', '#4A3E35', '#5A4C41'][i % 3]) + ';border-left:6px solid ' + (played ? '#E7A27C' : '#8F7C64'),
+        isOpen, toggle: () => this.setState({ open: isOpen ? -1 : i })
+      };
+    });
+    return {
+      listBox: 'display:flex;flex-direction:column;margin-top:8px;border-radius:0;' + (dark ? 'background:#1D1B18;color:#F3EEE6' : 'background:#fff;color:#1D1B18;border:1px solid #E6DFD3'),
+      pageTitle: v === 'list' ? 'My Musical Influences' : 'My Musical Influences Timeline', periods, styles, byTime: v !== 'list', isRiver: v === 'river', isShelf: v === 'shelf', isList: v === 'list',
+      tabRiver: tab(v === 'river'), tabShelf: tab(v === 'shelf'), tabList: tab(v === 'list'),
+      showRiver: () => this.setState({ view: 'river' }), showShelf: () => this.setState({ view: 'shelf' }), showList: () => this.setState({ view: 'list' })
+    };
+  }
+}
+</script>
+</body>
+</html>

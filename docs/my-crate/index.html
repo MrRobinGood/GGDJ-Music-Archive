@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My crate · GG-DJ Music Archive · Robin Good</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="The DJ sets, playlists and tracks you kept from GG DJ's music archive.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script src="https://widget.mixcloud.com/media/js/widgetApi.js" async></script>
+<script src="../assets/crate.js"></script>
+<style>
+:root{--paper:#F7F4EE;--ink:#1D1B18;--soft:#4A453E;--mute:#6B645A;--line:#E6DFD3;--accent:#A8481F;--wood:#2A2420;--wood2:#4A3E35;--cream:#F3EEE6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 'Source Serif 4',Georgia,serif;overflow-x:clip}
+body.playing{padding-bottom:180px}
+a{color:var(--accent)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+.sitebar{background:#fff;border-bottom:1px solid var(--line)}
+.sitebar .wrap{max-width:1200px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:14px;padding-bottom:14px}
+.sitebar img{height:34px;width:auto;display:block}
+.sitebar nav{display:flex;flex-wrap:wrap;gap:6px 22px;font:500 15px 'Inter Tight',sans-serif}
+.sitebar nav a{color:var(--ink);text-decoration:none;padding:6px 0}
+.sitebar nav a[aria-current]{color:var(--accent);border-bottom:2px solid var(--accent)}
+.crumb{font:500 14px 'Inter Tight',sans-serif;color:var(--mute);padding-top:24px}.crumb a{color:var(--mute)}
+h1{font:800 clamp(32px,5vw,48px)/1.05 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:12px 0 10px}
+.intro{font-size:18px;color:var(--soft);margin:0;max-width:680px}
+.btn{font:700 15px 'Inter Tight',sans-serif;background:var(--accent);color:#fff;border:1px solid var(--accent);border-radius:22px;padding:0 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.ghost{background:#fff;color:var(--accent)}
+.share{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:18px 0 0}
+.share label{font:500 13px 'Inter Tight',sans-serif;color:var(--soft);display:flex;flex-direction:column;gap:4px}
+.share input{font:16px 'Source Serif 4',serif;border:1px solid #DDD5C8;border-radius:6px;padding:9px 10px;min-height:44px;width:220px;background:#fff}
+.note{font:500 13px 'Inter Tight',sans-serif;color:var(--mute);margin:8px 0 0;word-break:break-all}
+/* the wooden crate */
+.crate{margin:28px 0 0;background:linear-gradient(#5A4A3E,#4A3E35);border-radius:10px 10px 4px 4px;padding:28px 20px 0 64px;border-bottom:18px solid var(--wood);display:flex;align-items:flex-end;overflow-x:auto;min-height:230px;scrollbar-width:thin}
+.sl{flex:none;width:150px;aspect-ratio:1;margin-left:-58px;border:0;padding:0;border-radius:3px;background:var(--wood) center/cover;box-shadow:-6px 0 12px rgba(0,0,0,.45);cursor:pointer;position:relative;transition:transform .18s;transform-origin:bottom center}
+.sl:nth-child(4n+1){transform:rotate(-3deg)}.sl:nth-child(4n+2){transform:rotate(2deg)}.sl:nth-child(4n+3){transform:rotate(-1deg)}.sl:nth-child(4n){transform:rotate(3deg)}
+.sl:hover,.sl:focus-visible,.sl.up{transform:translateY(-34px) rotate(0)!important;z-index:2;outline:none}
+.sl span{position:absolute;left:0;right:0;bottom:0;background:rgba(20,17,15,.78);color:var(--cream);font:700 11px/1.25 'Inter Tight',sans-serif;padding:5px 6px;text-align:left}
+.pulled{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.pulled img{width:110px;height:110px;object-fit:cover;border-radius:6px;background:var(--wood);flex:none}
+.pulled .tx{flex:1 1 220px;display:flex;flex-direction:column;gap:4px}
+.pulled b{font:800 19px/1.2 'Inter Tight',sans-serif}
+.pulled .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.label{font:700 13px 'Inter Tight',sans-serif;letter-spacing:.06em;color:var(--accent);margin:34px 0 10px}
+.rows{display:flex;flex-direction:column;gap:8px}
+.r{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px 8px 8px}
+.r .pb{width:42px;height:42px;flex:none;border-radius:50%;border:0;background:var(--accent);color:#fff;font:15px sans-serif;cursor:pointer}
+.r img{width:52px;height:52px;object-fit:cover;border-radius:5px;flex:none;background:var(--wood)}
+.r .tx{flex:1;display:flex;flex-direction:column}
+.r .tx b{font:700 15px/1.3 'Inter Tight',sans-serif}
+.r .tx a{color:inherit;text-decoration:none}.r .tx a:hover{text-decoration:underline}
+.r .tx span{font:500 13px 'Inter Tight',sans-serif;color:var(--mute)}
+.out{background:none;border:0;font:500 13px 'Inter Tight',sans-serif;color:var(--mute);text-decoration:underline;cursor:pointer;padding:6px}
+.empty{margin-top:26px;border:2px dashed #BFB3A2;border-radius:12px;padding:22px}
+.empty b{font:800 22px 'Inter Tight',sans-serif;display:block;margin-bottom:6px}
+.shared{margin-top:22px;background:var(--wood);color:var(--cream);border-radius:12px;padding:20px}
+.shared small{font:700 12px 'Inter Tight',sans-serif;letter-spacing:.08em;color:#E7A27C}
+.shared h2{margin:6px 0 4px;font:800 28px 'Inter Tight',sans-serif}
+.shared p{margin:0;color:#CFC6B8}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--wood);color:var(--cream);box-shadow:0 -8px 24px -10px rgba(0,0,0,.5)}
+#bar .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+#bar b{font:800 15px 'Inter Tight',sans-serif;flex:1 1 200px}
+#bar iframe{flex:1 1 100%;border:0;border-radius:6px;background:#fff}
+#bar .x{background:none;border:1px solid #5A4C41;color:var(--cream);border-radius:20px;min-height:40px;padding:0 14px;font:700 14px 'Inter Tight',sans-serif;cursor:pointer}
+footer{border-top:1px solid #DDD5C8;margin-top:48px;padding:20px 0 40px;font:500 13px 'Inter Tight',sans-serif;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:560px){.sl{width:118px;margin-left:-46px}.crate{padding-left:52px;min-height:190px}}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="wrap"><a href="https://robingood.com/" aria-label="Robin Good homepage"><img src="../assets/wordmark.svg" alt="Robin Good"></a><nav aria-label="Main navigation"><a href="https://robingood.com/key-ideas/">Key Ideas</a><a href="https://robingood.com/interviews-talks-presentations/">Interviews &amp; Presentations</a><a href="https://robingood.com/tools/">Tools</a><a href="../">Music</a><a href="https://robingood.com/it/podcast/">Podcast</a></nav></div></div>
+<main class="wrap" id="app"></main>
+<div id="bar" hidden></div>
+<script>
+(function(){
+const C=window.Crate, esc=C.esc, app=document.getElementById('app');
+const KINDS=[['set','DJ SETS'],['trk','TRACKS FROM MY SETS'],['pl','PLAYLISTS'],['lt','LISTENER TRACKS']];
+const FOOT='<footer><span>GG-DJ Music Archive · Robin Good · Version 0.49</span><span>Your crate lives in this browser only.</span></footer>';
+const link=x=>x.k==='set'?'../sets/#s-'+x.id:x.k==='trk'?'../sets/#s-'+x.id:x.k==='pl'?'../#p-'+x.id:'../listeners-tracks/#t-'+x.id;
+const kindWord={set:'DJ set',trk:'Track',pl:'Playlist',lt:'Listener track'};
+
+// ---- the player at the bottom
+function play(x){
+  const bar=document.getElementById('bar');let src='',h=60;
+  if(x.k==='set'||x.k==='trk'){src='https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&hide_artwork=1&mini=1&light=1&autoplay=1&feed='+encodeURIComponent(x.e||'');}
+  else if(x.k==='pl'){src='https://open.spotify.com/embed/playlist/'+encodeURIComponent(x.id)+'?theme=0';h=152;}
+  else if(x.k==='lt'){src=x.e||'';h=/spotify/.test(src)?152:/soundcloud/.test(src)?120:/mixcloud/.test(src)?60:200;}
+  if(!src){location.href=link(x);return;}
+  bar.innerHTML='<div class="wrap"><b>'+esc(x.t)+(x.ts!=null?' <span style="font-weight:500;color:#CFC6B8">from '+esc(mt(x.ts))+'</span>':'')+'</b><button class="x">Close ✕</button><iframe id="bpl" style="height:'+h+'px" title="Player for '+esc(x.t)+'" src="'+esc(src)+'" allow="autoplay; encrypted-media; clipboard-write; fullscreen"></iframe></div>';
+  bar.hidden=false;document.body.classList.add('playing');
+  bar.querySelector('.x').onclick=()=>{bar.hidden=true;bar.innerHTML='';document.body.classList.remove('playing');};
+  if(x.k==='trk'&&x.ts>0){const go=()=>{try{const w=Mixcloud.PlayerWidget(document.getElementById('bpl'));w.ready.then(()=>w.play().then(()=>w.seek(x.ts)).catch(()=>w.seek(x.ts)));}catch(e){}};
+    if(window.Mixcloud)go();else{let n=0;const t=setInterval(()=>{if(window.Mixcloud||++n>40){clearInterval(t);if(window.Mixcloud)go();}},150);}}
+}
+function mt(s){s=+s||0;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+x:m+':'+x;}
+
+// ---- your own crate
+function mine(){
+  const A=C.all();
+  if(!A.length){app.innerHTML='<div class="crumb"><a href="../">GG-DJ Music Archive</a> › My crate</div><h1>My crate</h1>'+
+    '<div class="empty"><b>Your crate is empty</b><p style="margin:0 0 14px">Press the round <b style="font-family:Inter Tight,sans-serif">+</b> on any DJ set, playlist or track you like. It waits here for you next time.</p><a class="btn" href="../sets/">Start with my DJ sets</a></div>'+FOOT;return;}
+  let pulled=null;
+  const draw=()=>{const A=C.all();
+    if(!A.length){mine();return;}
+    const groups=KINDS.map(([k,name])=>{const L=A.filter(x=>x.k===k);return L.length?'<p class="label">'+name+' · '+L.length+'</p><div class="rows">'+L.map(row).join('')+'</div>':'';}).join('');
+    app.innerHTML='<div class="crumb"><a href="../">GG-DJ Music Archive</a> › My crate</div><h1>My crate</h1>'+
+     '<p class="intro">What you kept. It lives in this browser only. Nobody else sees it, me included.</p>'+
+     '<div class="share"><label>Your name on the shared crate (optional)<input id="nm" maxlength="40" autocomplete="given-name"></label><button class="btn" id="sh">Share my crate</button></div><p class="note" id="shn"></p>'+
+     '<div class="crate" role="list" aria-label="Your crate, newest first">'+A.slice(0,16).map((x,i)=>'<button class="sl'+(pulled===i?' up':'')+'" role="listitem" data-i="'+i+'" style="background-image:url(\''+esc(x.c)+'\')" aria-label="Pull out '+esc(x.t)+'"><span>'+esc(x.t)+'</span></button>').join('')+'</div>'+
+     (pulled!=null&&A[pulled]?pulledHTML(A[pulled]):'<p class="note">Tap a sleeve to pull it out. '+(A.length>16?'The crate shows your 16 newest. All '+A.length+' are in the list below.':'')+'</p>')+
+     groups+FOOT;
+    app.querySelectorAll('.sl').forEach(b=>b.onclick=()=>{pulled=+b.dataset.i===pulled?null:+b.dataset.i;draw();const p=document.querySelector('.pulled');if(p)p.scrollIntoView({behavior:'smooth',block:'nearest'});});
+    wireRows(A,draw);
+    const pb=document.getElementById('pp');if(pb)pb.onclick=()=>play(A[pulled]);
+    const bk=document.getElementById('pk');if(bk)bk.onclick=()=>{pulled=null;draw();};
+    const po=document.getElementById('po');if(po)po.onclick=()=>{C.remove(A[pulled]);pulled=null;draw();};
+    document.getElementById('sh').onclick=share;
+  };
+  draw();
+}
+function pulledHTML(x){return '<div class="pulled"><img alt="" src="'+esc(x.c)+'"><div class="tx"><span style="font:700 12px Inter Tight,sans-serif;letter-spacing:.08em;color:var(--accent)">'+esc(kindWord[x.k]||'').toUpperCase()+'</span><b>'+esc(x.t)+'</b><span style="font:500 14px Inter Tight,sans-serif;color:var(--mute)">'+esc(x.s||'')+'</span>'+
+  '<div class="acts"><button class="btn" id="pp">▶ Play</button><a class="btn ghost" href="'+esc(link(x))+'">Open its page</a><button class="btn ghost" id="pk">Put it back</button><button class="out" id="po">Take it out of the crate</button></div></div></div>';}
+function row(x,i){return '<div class="r" data-key="'+esc(C.key(x))+'"><button class="pb" aria-label="Play '+esc(x.t)+'">▶</button><img loading="lazy" alt="" src="'+esc(x.c)+'"><div class="tx"><b><a href="'+esc(link(x))+'">'+esc(x.t)+'</a></b><span>'+esc(x.s||'')+'</span></div><button class="out">Take out</button></div>';}
+function wireRows(A,after){app.querySelectorAll('.r').forEach(r=>{const x=A.find(y=>C.key(y)===r.dataset.key);if(!x)return;
+  r.querySelector('.pb').onclick=()=>play(x);const o=r.querySelector('.out');if(o)o.onclick=()=>{C.remove(x);after();};});}
+
+// ---- sharing: the list travels inside the link
+function enc(A){const s=JSON.stringify(A.map(x=>x.ts!=null?[x.k,x.id,x.ts]:[x.k,x.id]));return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+function dec(s){try{s=s.replace(/-/g,'+').replace(/_/g,'/');return JSON.parse(decodeURIComponent(escape(atob(s))));}catch(e){return null;}}
+function share(){
+  const nm=(document.getElementById('nm').value||'').trim().slice(0,40);
+  const url=C.PAGE+'#c='+enc(C.all())+(nm?'&n='+encodeURIComponent(nm):'');
+  const msg=nm?nm+"'s crate from GG DJ's music archive":'My crate from GG DJ\'s music archive';
+  const done=t=>{document.getElementById('shn').innerHTML=t+'<br><a href="'+esc(url)+'">'+esc(url.length>90?url.slice(0,90)+'…':url)+'</a>';};
+  if(navigator.share){navigator.share({title:msg,url}).catch(()=>{});return;}
+  (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>done('Link copied. Paste it in a message to a friend.')).catch(()=>done('Copy this link and send it to a friend:'));
+}
+
+// ---- someone else's crate: look up titles and covers from the archive itself
+const pick=(html,id)=>{const m=html.match(new RegExp('<script type="application/json" id="'+id+'">([\\s\\S]*?)<\/script>'));try{return m?JSON.parse(m[1]):[];}catch(e){return [];}};
+function resolve(list){
+  return Promise.all([fetch('../sets/').then(r=>r.text()).catch(()=>''),fetch('../').then(r=>r.text()).catch(()=>''),fetch('../data/published.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({items:[]}))])
+  .then(([sh,ph,pub])=>{const S=pick(sh,'data'),P=pick(ph,'data'),L=(pub.items||[]).filter(x=>x.type==='track');
+    const fd=d=>{const x=new Date(d+'T12:00:00');return x.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});};
+    const poster=s=>s.poster?C.BASE+'sets/posters/'+s.id.normalize('NFKD').replace(/[̀-ͯ]/g,'')+'.jpg':s.cover;
+    return list.map(([k,id,ts])=>{
+      if(k==='set'||k==='trk'){const s=S.find(x=>x.id===id);if(!s)return null;
+        if(k==='set')return {k,id,t:s.short||s.title,s:s.venue+', Holbox · '+fd(s.date),c:poster(s),e:s.key};
+        const t=(s.tracks||[]).find(r=>r[0]===ts);return {k,id,ts,t:t?(t[2]?t[2]+' · '+t[1]:t[1]):'A track from '+(s.short||s.title),s:'from '+(s.short||s.title)+' at '+mt(ts),c:poster(s),e:s.key};}
+      if(k==='pl'){const p=P.find(x=>x.id===id);if(!p)return null;return {k,id,t:p.title,s:p.style+' · '+p.songs+' songs',c:p.big||C.BASE+'covers/'+p.id+'.jpg'};}
+      if(k==='lt'){const x=L.find(y=>y.id===id);if(!x)return null;return {k,id,t:x.title,s:x.artist||'',c:x.thumb||'',e:x.embed||''};}
+      return null;}).filter(Boolean);});
+}
+function sharedView(list,name){
+  app.innerHTML='<p class="note" style="margin-top:30px">Opening the crate…</p>';
+  resolve(list).then(A=>{
+    app.innerHTML='<div class="crumb"><a href="../">GG-DJ Music Archive</a> › A shared crate</div>'+
+     '<div class="shared"><small>A CRATE SOMEONE SHARED WITH YOU</small><h2>'+(name?esc(name)+'’s crate':'A shared crate')+'</h2><p>'+(name?esc(name)+' picked':'Someone picked')+' these from my music archive. Play them here, and keep the ones you like.</p><p style="margin-top:6px;font:700 14px Inter Tight,sans-serif;color:#E7A27C">GG DJ</p></div>'+
+     (A.length?'<p class="label">'+A.length+(A.length===1?' THING':' THINGS')+' IN THIS CRATE</p><div class="rows">'+A.map(x=>'<div class="r" data-key="'+esc(C.key(x))+'"><button class="pb" aria-label="Play '+esc(x.t)+'">▶</button><img loading="lazy" alt="" src="'+esc(x.c)+'"><div class="tx"><b><a href="'+esc(link(x))+'">'+esc(x.t)+'</a></b><span>'+esc(kindWord[x.k])+' · '+esc(x.s||'')+'</span></div>'+C.btn(x)+'</div>').join('')+'</div>'+
+       '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button class="btn" id="all">Keep them all in my crate</button><a class="btn ghost" href="./" id="own">Go to my own crate</a></div>'
+      :'<p class="empty">This crate looks empty. Some things in it may have moved.</p>')+FOOT;
+    wireRows(A,()=>{});
+    const al=document.getElementById('all');if(al)al.onclick=()=>{A.slice().reverse().forEach(x=>C.add(Object.assign({},x),true));al.textContent='✓ All kept in your crate';C.paint();};
+    document.getElementById('own').onclick=e=>{e.preventDefault();history.replaceState(null,'','./');mine();};
+  });
+}
+
+function route(){const h=location.hash;
+  if(h.startsWith('#c=')){const p=new URLSearchParams(h.slice(1));const list=dec(p.get('c')||'');if(list&&list.length){sharedView(list.slice(0,200),(p.get('n')||'').slice(0,40));return;}}
+  mine();}
+window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-01T09:35:00Z"
+ },
+ "title": "\"My crate\", rough options v0.01",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 600,
+   "title": "1 Keep pill"
+  },
+  "Crate-icon.dc.html": {
+   "x": 680,
+   "y": 0,
+   "w": 600,
+   "h": 600,
+   "title": "2 Crate icon"
+  },
+  "Track-keep.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 600,
+   "h": 600,
+   "title": "3 Keep one track inside a set"
+  },
+  "Page-list.dc.html": {
+   "x": 2040,
+   "y": 0,
+   "w": 600,
+   "h": 720,
+   "title": "4 Crate page, by kind"
+  },
+  "Page-crate.dc.html": {
+   "x": 0,
+   "y": 860,
+   "w": 600,
+   "h": 600,
+   "title": "5 Crate page, a real crate"
+  },
+  "Page-log.dc.html": {
+   "x": 680,
+   "y": 860,
+   "w": 600,
+   "h": 600,
+   "title": "6 Crate page, one long list"
+  },
+  "Shared.dc.html": {
+   "x": 1360,
+   "y": 860,
+   "w": 600,
+   "h": 660,
+   "title": "7 A crate someone shared"
+  },
+  "Home-and-empty.dc.html": {
+   "x": 2040,
+   "y": 860,
+   "w": 600,
+   "h": 600,
+   "title": "8 On the music home, and empty"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Crate-icon.dc.html",
+  "Track-keep.dc.html",
+  "Page-list.dc.html",
+  "Page-crate.dc.html",
+  "Page-log.dc.html",
+  "Shared.dc.html",
+  "Home-and-empty.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "\"My crate\": 3 ways to keep, 3 crate pages, sharing, coming back",
+   "kind": "title1",
+   "maxW": 2600
+  }
+ },
+ "designSystems": []
+}

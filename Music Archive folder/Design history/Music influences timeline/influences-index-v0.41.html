@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Musical Influences Timeline · GG-DJ Music Archive · Robin Good</title>
+<meta name="description" content="The music that shaped my ears, from my father's records to the DJ sets I play today.">
+<link rel="canonical" href="https://robingood.com/music/influences/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F7F4EE;--ink:#1D1B18;--soft:#4A453E;--mute:#6B645A;--line:#E6DFD3;--accent:#A8481F;--wood:#2A2420;--cream:#F3EEE6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 'Source Serif 4',Georgia,serif;overflow-x:clip}
+a{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+.sitebar{background:#fff;border-bottom:1px solid var(--line)}
+.sitebar .wrap{max-width:1200px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:14px;padding-bottom:14px}
+.sitebar img{height:34px;width:auto;display:block}
+.sitebar nav{display:flex;flex-wrap:wrap;gap:6px 22px;font:500 15px 'Inter Tight',sans-serif}
+.sitebar nav a{color:var(--ink);text-decoration:none;padding:6px 0}
+.sitebar nav a[aria-current]{color:var(--accent);border-bottom:2px solid var(--accent)}
+.crumb{font:500 14px 'Inter Tight',sans-serif;color:var(--mute);padding-top:24px}
+.crumb a{color:var(--mute)}
+h1{font:800 clamp(32px,5vw,44px)/1.05 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:10px 0 10px}
+.intro{max-width:680px;font-size:18px;color:var(--soft);margin:0 0 18px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.tabs a{font:700 15px 'Inter Tight',sans-serif;min-height:44px;padding:0 20px;border-radius:22px;border:1px solid #DDD5C8;background:#fff;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.tabs a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.label{font:700 11px 'Inter Tight',sans-serif;letter-spacing:.14em;color:var(--mute);margin:0 0 6px}
+.jump{display:flex;gap:2px;height:30px}
+.jump a{display:block;flex-basis:0;min-width:6px;border-radius:2px;background:#8F7C64}
+.jump a:nth-child(even){background:#B9A88F}.jump a.dj{background:var(--accent)}
+.axis{display:flex;justify-content:space-between;font:500 11px 'Inter Tight',sans-serif;color:var(--mute);margin:4px 0 20px}
+.river .p{display:grid;grid-template-columns:110px 28px minmax(0,1fr);gap:14px;font-family:'Inter Tight',sans-serif}
+.river .y{text-align:right;padding:14px 0}.river .y b{display:block;font-size:17px}.river .y span{font-size:12px;color:var(--mute)}
+.river .ln{display:flex;justify-content:center;background:linear-gradient(var(--ink),var(--ink)) center/2px 100% no-repeat}
+.river .dot{width:14px;height:14px;border-radius:50%;margin-top:20px;background:var(--ink);box-shadow:0 0 0 4px var(--paper)}
+.river .dj .dot{background:var(--accent)}
+.river .t{padding:14px 0;border-bottom:1px solid var(--line)}
+.river .t h2{margin:0;font-size:19px;font-weight:800}
+.river .t p{margin:3px 0 0;font-size:14px;line-height:1.45;color:var(--soft)}
+.shelf{background:var(--wood);border-radius:8px;padding:22px 20px;display:flex;flex-direction:column;gap:5px}
+.shelf .hint{font-style:italic;font-size:14px;color:#CFC6B8;margin:0 0 8px}
+.spine{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;padding:8px 14px;color:var(--cream);border-radius:4px;border-left:6px solid #8F7C64;font:800 15px 'Inter Tight',sans-serif}
+.spine small{font:500 12px 'Inter Tight',sans-serif;color:#E7A27C;white-space:nowrap}
+.spine.dj{background:#7E3415 !important;border-left-color:#E7A27C}
+.spine[aria-expanded=true]{border-radius:4px 4px 0 0}
+.spine:focus-visible{outline:2px solid #E7A27C;outline-offset:2px}
+.open{background:var(--cream);color:var(--ink);border-radius:0 0 4px 4px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:18px 36px;font-family:'Inter Tight',sans-serif}
+.open h3{font-size:11px;letter-spacing:.12em;color:var(--accent);margin:0 0 4px}
+.open ul{margin:0;padding-left:18px;font-size:14px;line-height:1.6}
+.board{height:10px;background:#6B5446;border-radius:2px;margin-top:6px}
+.list{background:#fff;border:1px solid var(--line);padding:28px 36px 40px;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;color:var(--ink);max-width:760px}
+.list section{margin:0 0 30px}
+.list h2{margin:0 0 12px;font-size:20px;font-weight:700;line-height:1.3}
+.list ul{margin:0;padding-left:40px;font-size:19px;line-height:1.95}
+.list .gap{margin-top:16px}
+@media(max-width:600px){.river .p{grid-template-columns:72px 22px minmax(0,1fr);gap:8px}.list{padding:22px 20px 30px}.list ul{padding-left:26px;font-size:18px}}
+footer{border-top:1px solid #DDD5C8;margin-top:40px;padding:20px 0 40px;font:500 13px 'Inter Tight',sans-serif;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="application/json" id="data">{"periods": [{"years": "1958–66", "age": "1–9", "s": 1958, "e": 1966, "name": "My Child Ears at Home: My Father’s Music", "dj": false, "groups": [{"label": "Classical Symphonic & Opera", "names": ["Dvořák", "Wagner", "Mussorgsky", "Beethoven", "Verdi", "Puccini"]}, {"label": "Italian Culture", "names": ["Fanfara dei Bersaglieri"]}]}, {"years": "1966–68", "age": "9–11", "s": 1966, "e": 1968, "name": "On Music Cassettes", "dj": false, "groups": [{"label": "Pop Songwriters", "names": ["The Beatles", "Simon & Garfunkel", "Cat Stevens"]}]}, {"years": "1968–70", "age": "11–13", "s": 1968, "e": 1970, "name": "My First Records", "dj": false, "groups": [{"label": "Italian Pop ’60s–’70s", "names": ["Lucio Battisti", "Mina", "Little Tony", "Adriano Celentano", "Equipe 84", "Fred Bongusto", "Gino Paoli", "Patty Pravo"]}, {"label": "Instrumental, Orchestral Pop, Easy Listening", "names": ["Fausto Papetti", "Burt Bacharach"]}]}, {"years": "1970–72", "age": "13–15", "s": 1970, "e": 1972, "name": "Teenage Years", "dj": false, "groups": [{"label": "Pop", "names": ["Bee Gees", "Elton John", "David Bowie", "Lou Reed"]}]}, {"years": "1971–74", "age": "14–17", "s": 1971, "e": 1974, "name": "Private Party DJ", "dj": true, "groups": [{"label": "Early Disco", "names": ["The Ritchie Family", "KC and the Sunshine Band", "Hues Corporation", "George McCrae", "Silver Convention", "Timmy Thomas", "Van McCoy", "Gloria Gaynor"]}]}, {"years": "1973–75", "age": "16–18", "s": 1973, "e": 1975, "name": "Country and Rock Influences", "dj": false, "groups": [{"label": "Rock", "names": ["Neil Young", "Creedence Clearwater Revival", "Deep Purple", "Pink Floyd"]}]}, {"years": "1976–77", "age": "19–20", "s": 1976, "e": 1977, "name": "GGinternational Radio DJ", "dj": true, "groups": [{"label": "Soul and R&B", "names": ["James Brown", "Curtis Mayfield", "Isaac Hayes", "Marvin Gaye", "Stevie Wonder", "Chaka Khan", "Diana Ross", "Anita Baker", "Teena Marie", "Michael Jackson", "Prince", "Donald Fagen · Steely Dan", "Chicago", "Quincy Jones"]}, {"label": "Philly Sound", "names": ["MFSB", "Salsoul Orchestra", "The O’Jays", "Harold Melvin & the Blue Notes", "Billy Paul", "The Three Degrees", "The Intruders", "Lou Rawls", "The Trammps", "The Jones Girls", "Tavares"]}]}, {"years": "1977–84", "age": "20–27", "s": 1977, "e": 1984, "name": "Disco and Funky Ears", "dj": false, "groups": [{"label": "Disco", "names": ["Barry White", "Love Unlimited Orchestra", "Chic", "Donna Summer", "Sister Sledge"]}, {"label": "Funk", "names": ["Average White Band", "Parliament-Funkadelic", "Commodores", "Kool & the Gang", "Heatwave", "Earth, Wind & Fire", "Tower of Power", "Rick James"]}]}, {"years": "1984–89", "age": "27–32", "s": 1984, "e": 1989, "name": "Fusion and Jazz Funk", "dj": false, "groups": [{"label": "Soul Jazz", "names": ["Eumir Deodato", "Lonnie Liston Smith", "The Crusaders", "Roy Ayers", "George Benson", "George Duke"]}, {"label": "Fusion", "names": ["Caldera", "Yellowjackets", "Bob James", "Ramsey Lewis", "Joe Sample", "Larry Carlton", "Pat Metheny", "Michael Franks", "Al Jarreau"]}]}, {"years": "1990–2000", "age": "33–43", "s": 1990, "e": 2000, "name": "House and Chill Out", "dj": false, "groups": [{"label": "Neo Soul", "names": ["Pino Daniele", "George Michael", "Incognito", "Level 42", "Down to the Bone"]}, {"label": "Chill Out and Downtempo", "names": ["Café del Mar", "Buddha Bar", "Hed Kandy", "St Germain"]}]}, {"years": "2000–15", "age": "43–58", "s": 2000, "e": 2015, "name": "Deep House and Soulful", "dj": false, "groups": [{"label": "Deep and Dance House", "names": ["Miguel Migs", "Frankie Knuckles", "Kerri Chandler", "Louie Vega", "Masters At Work", "Joey Negro", "Ministry of Funk", "The Sunburst Band", "Ralf GUM", "Jimpster"]}]}, {"years": "2015–21", "age": "58–64", "s": 2015, "e": 2021, "name": "New Jazz and Groove", "dj": false, "groups": [{"label": "New Jazz", "names": ["Tom Misch", "Snarky Puppy", "Yussef Dayes"]}]}, {"years": "2021 on", "age": "64 on", "s": 2021, "e": 2026, "name": "GG DJ", "dj": true, "groups": [{"label": "New House", "names": ["Silk Sonic", "Felipe Gordon", "Cody Currie", "Hotmood", "Atjazz", "Ross Couch", "Babs Presents", "Mo’ Cream", "Frank Roger", "Eric Kupper", "Col Lawton", "Crackazat", "Mo’ Horizons", "Schmoov!", "Folamour", "Bellaire", "Jo Paciello", "Raffaele Ciavolino", "Daisuke Miyamoto", "Fouk", "Angelo Ferreri", "Scruscru", "Makito", "Marc Cotterell", "Junktion", "Pinto", "Kraak & Smaak", "Jamie Jones", "David Penn", "Kevin McKay", "Rick Silva", "Scott Diaz", "Grant Nelson", "The Shapeshifters", "Art of Tones", "Tuccillo", "Saison", "T. Markakis", "Luis Radio"]}]}], "styles": [{"name": "Classical Symphonic & Opera", "cols": [["Dvořák", "Wagner", "Mussorgsky", "Beethoven", "Verdi", "Puccini"]]}, {"name": "Italian Culture", "cols": [["Fanfara dei Bersaglieri"]]}, {"name": "Italian Pop ’60s–’70s", "cols": [["Lucio Battisti", "Mina", "Little Tony", "Adriano Celentano", "Equipe 84", "Fred Bongusto", "Gino Paoli", "Patty Pravo"]]}, {"name": "Pop Songwriters", "cols": [["The Beatles", "Simon & Garfunkel", "Cat Stevens"]]}, {"name": "Instrumental, Orchestral Pop, Easy Listening", "cols": [["Fausto Papetti", "Burt Bacharach"]]}, {"name": "Pop", "cols": [["Bee Gees", "Elton John", "David Bowie", "Lou Reed"]]}, {"name": "Rock", "cols": [["Neil Young", "Creedence Clearwater Revival", "Deep Purple", "Pink Floyd"]]}, {"name": "Early Disco", "cols": [["The Ritchie Family", "KC and the Sunshine Band", "Hues Corporation", "George McCrae", "Silver Convention", "Timmy Thomas", "Van McCoy", "Gloria Gaynor"]]}, {"name": "Philly Sound", "cols": [["MFSB", "Salsoul Orchestra", "The O’Jays", "Harold Melvin & the Blue Notes", "Billy Paul", "The Three Degrees", "The Intruders", "Lou Rawls", "The Trammps", "The Jones Girls", "Tavares"]]}, {"name": "Soul and R&B", "cols": [["James Brown", "Curtis Mayfield", "Isaac Hayes", "Marvin Gaye", "Stevie Wonder"], ["Chaka Khan", "Diana Ross", "Anita Baker", "Teena Marie"], ["Michael Jackson", "Prince", "Donald Fagen · Steely Dan", "Chicago", "Quincy Jones"]]}, {"name": "Disco", "cols": [["Barry White", "Love Unlimited Orchestra", "Chic", "Donna Summer", "Sister Sledge"]]}, {"name": "Funk", "cols": [["Average White Band", "Parliament-Funkadelic", "Commodores", "Kool & the Gang", "Heatwave", "Earth, Wind & Fire", "Tower of Power", "Rick James"]]}, {"name": "Soul Jazz", "cols": [["Eumir Deodato", "Lonnie Liston Smith", "The Crusaders", "Roy Ayers", "George Benson", "George Duke"]]}, {"name": "Fusion", "cols": [["Caldera", "Yellowjackets", "Bob James", "Ramsey Lewis", "Joe Sample", "Larry Carlton", "Pat Metheny", "Michael Franks", "Al Jarreau"]]}, {"name": "Neo Soul", "cols": [["Pino Daniele", "George Michael", "Incognito", "Level 42", "Down to the Bone"]]}, {"name": "Chill Out and Downtempo", "cols": [["Café del Mar", "Buddha Bar", "Hed Kandy", "St Germain"]]}, {"name": "New Jazz", "cols": [["Tom Misch", "Snarky Puppy", "Yussef Dayes"]]}, {"name": "Deep and Dance House", "cols": [["Miguel Migs", "Frankie Knuckles", "Kerri Chandler", "Louie Vega", "Masters At Work", "Joey Negro", "Ministry of Funk", "The Sunburst Band", "Ralf GUM", "Jimpster"]]}, {"name": "New House", "cols": [["Silk Sonic", "Felipe Gordon", "Cody Currie", "Hotmood"], ["Atjazz", "Ross Couch", "Babs Presents", "Mo’ Cream", "Frank Roger", "Eric Kupper", "Col Lawton", "Crackazat", "Mo’ Horizons", "Schmoov!", "Folamour", "Bellaire", "Jo Paciello", "Raffaele Ciavolino", "Daisuke Miyamoto", "Fouk", "Angelo Ferreri", "Scruscru", "Makito", "Marc Cotterell", "Junktion", "Pinto", "Kraak & Smaak", "Jamie Jones", "David Penn", "Kevin McKay", "Rick Silva", "Scott Diaz", "Grant Nelson", "The Shapeshifters", "Art of Tones", "Tuccillo", "Saison", "T. Markakis", "Luis Radio"]]}]}</script>
+<script>
+{
+const app=document.getElementById('app');
+const X=JSON.parse(document.getElementById('data').textContent),P=X.periods,S=X.styles;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BAR='<div class="sitebar"><div class="wrap"><a href="https://robingood.com/" aria-label="Robin Good homepage"><img src="../assets/wordmark.svg" alt="Robin Good"></a><nav aria-label="Main navigation"><a href="https://robingood.com/key-ideas/">Key Ideas</a><a href="https://robingood.com/interviews-talks-presentations/">Interviews &amp; Presentations</a><a href="https://robingood.com/tools/">Tools</a><a href="../" aria-current="page">Music</a><a href="https://robingood.com/it/podcast/">Podcast</a></nav></div></div>';
+const FOOT='<footer><span>GG-DJ Music Archive · Robin Good · Version 0.41</span><span>Names get added as I remember them.</span></footer>';
+let open=-1;
+function render(){
+  const v=(location.hash.slice(1)||'timeline');const view=['timeline','shelf','artists'].includes(v)?v:'timeline';
+  const title=view==='artists'?'My Musical Influences':'My Musical Influences Timeline';
+  document.title=title+' · GG-DJ Music Archive · Robin Good';
+  const tab=(k,l)=>'<a href="#'+k+'"'+(view===k?' aria-current="page"':'')+'>'+l+'</a>';
+  let body='';
+  const jump='<p class="label">JUMP TO A TIME · EACH BLOCK AS LONG AS IT LASTED</p><div class="jump">'+P.map((p,i)=>'<a href="#" data-j="'+i+'" class="'+(p.dj?'dj':'')+'" style="flex-grow:'+Math.max(p.e-p.s,1)+'" title="'+esc(p.years+' · '+p.name)+'" aria-label="Jump to '+esc(p.name)+'"></a>').join('')+'</div><div class="axis"><span>1958</span><span>1970</span><span>1980</span><span>1990</span><span>2000</span><span>2010</span><span>today</span></div>';
+  if(view==='timeline') body=jump+'<div class="river">'+P.map((p,i)=>'<div class="p'+(p.dj?' dj':'')+'" id="p'+i+'"><div class="y"><b>'+esc(p.years)+'</b><span>age '+esc(p.age)+'</span></div><div class="ln"><div class="dot"></div></div><div class="t"><h2>'+esc(p.name)+'</h2><p>'+esc(p.groups.flatMap(g=>g.names).join(' · '))+'</p></div></div>').join('')+'</div>';
+  else if(view==='shelf') body=jump+'<div class="shelf"><p class="hint">Each time of my life lies on the shelf like a record. The longer it lasted, the longer the spine. Click one to open it.</p>'+P.map((p,i)=>{const len=Math.max(p.e-p.s,1);return '<div id="p'+i+'"><button class="spine'+(p.dj?' dj':'')+'" data-o="'+i+'" aria-expanded="'+(open===i)+'" style="width:'+Math.min(100,38+len*4)+'%;background:'+['#3B312A','#4A3E35','#5A4C41'][i%3]+'"><span>'+esc(p.name)+'</span><small>'+esc(p.years)+'</small></button>'+(open===i?'<div class="open">'+p.groups.map(g=>'<div><h3>'+esc(g.label.toUpperCase())+'</h3><ul>'+g.names.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul></div>').join('')+'</div>':'')+'</div>';}).join('')+'<div class="board"></div></div>';
+  else body='<div class="list">'+S.map(st=>'<section><h2>'+esc(st.name)+'</h2>'+st.cols.map((c,k)=>'<ul'+(k?' class="gap"':'')+'>'+c.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul>').join('')+'</section>').join('')+'</div>';
+  app.innerHTML=BAR+'<div class="wrap"><div class="crumb"><a href="../">GG-DJ Music Archive</a> › '+esc(title)+'</div><h1>'+esc(title)+'</h1><p class="intro">The music that shaped my ears, from my father\u2019s records to the sets I play today. Orange marks the times I was the one playing it for others.</p><nav class="tabs" aria-label="Choose a view">'+tab('timeline','River')+tab('shelf','Shelf')+tab('artists','Every artist')+'</nav>'+body+FOOT+'</div>';
+  app.querySelectorAll('[data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();const el=document.getElementById('p'+a.dataset.j);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
+  app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const i=+b.dataset.o;open=open===i?-1:i;const y=scrollY;render();scrollTo(0,y);});
+}
+window.addEventListener('hashchange',()=>{render();scrollTo(0,0);});
+render();
+}
+</script>
+</body>
+</html>

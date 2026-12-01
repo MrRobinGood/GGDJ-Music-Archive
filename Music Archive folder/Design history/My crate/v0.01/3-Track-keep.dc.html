@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>3 Keep one track inside a set</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&amp;family=Source+Serif+4:wght@400;600&amp;family=Caveat:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A8481F}a:hover{color:#7E3415}
+</style>
+</helmet>
+<div style="width:600px;min-height:600px;box-sizing:border-box;background:#F7F4EE;color:#1D1B18;font:15px/1.5 'Source Serif 4',Georgia,serif;padding:22px 24px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:800 13px 'Inter Tight',sans-serif;letter-spacing:.06em;color:#A8481F">3 · KEEP ONE TRACK</span><span style="font:500 12px 'Inter Tight',sans-serif;color:#6B645A">on each line of a set’s track list</span></div>
+<span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">Each track line gets a small + at the end. Keeping a track keeps its time too.</span><div style="background:#fff;border:1px solid #E6DFD3;border-radius:10px;padding:6px 12px"><div style="display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #F0EAE0"><span style="font-family:'Inter Tight',sans-serif;color:#A8481F;width:44px">0:00</span><span style="flex:1"><b style="font-family:'Inter Tight',sans-serif">[Artist]</b> · [Track]</span><button aria-label="Keep this track" style="width:36px;height:36px;border-radius:50%;border:1px solid #DDD5C8;background:#fff;color:#1D1B18;font-family:'Inter Tight',sans-serif;font-weight:700">+</button></div><div style="display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #F0EAE0"><span style="font-family:'Inter Tight',sans-serif;color:#A8481F;width:44px">6:12</span><span style="flex:1"><b style="font-family:'Inter Tight',sans-serif">[Artist]</b> · [Track]</span><button aria-label="Keep this track" style="width:36px;height:36px;border-radius:50%;border:1px solid #1D1B18;background:#1D1B18;color:#fff;font-family:'Inter Tight',sans-serif;font-weight:700">✓</button></div><div style="display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #F0EAE0"><span style="font-family:'Inter Tight',sans-serif;color:#A8481F;width:44px">12:40</span><span style="flex:1"><b style="font-family:'Inter Tight',sans-serif">[Artist]</b> · [Track]</span><button aria-label="Keep this track" style="width:36px;height:36px;border-radius:50%;border:1px solid #DDD5C8;background:#fff;color:#1D1B18;font-family:'Inter Tight',sans-serif;font-weight:700">+</button></div><div style="display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #F0EAE0"><span style="font-family:'Inter Tight',sans-serif;color:#A8481F;width:44px">19:05</span><span style="flex:1"><b style="font-family:'Inter Tight',sans-serif">[Artist]</b> · [Track]</span><button aria-label="Keep this track" style="width:36px;height:36px;border-radius:50%;border:1px solid #DDD5C8;background:#fff;color:#1D1B18;font-family:'Inter Tight',sans-serif;font-weight:700">+</button></div></div><span style="font-family:'Inter Tight',sans-serif;font-size:12px;color:#6B645A">In the crate it shows as: [Artist] · [Track], “from [Set title] at 6:12”. Play starts the set right there.</span></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":600,"height":600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
