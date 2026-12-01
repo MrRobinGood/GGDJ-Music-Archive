@@ -21,7 +21,7 @@ Robin Good's music world: the Spotify playlists, the recorded DJ sets with photo
 1. Robin changes the site only in his site folder, `robingood-com/`, and uploads it with "Deploy to Pair". The deploy also writes `music/backup-files.txt`, a list of every music file.
 2. Every Wednesday GitHub reads that list from robingood.com and copies each file into `docs/`. It saves only what changed. It never deletes anything.
 3. When something changed, it asks the Internet Archive (web.archive.org) to keep a copy of the main music pages.
-4. Once a month a second job saves every playlist's track list from Spotify into `docs/tracks.json`.
+4. Every day a second job saves every playlist's track list from Spotify into `docs/tracks.json`. Each "Deploy to Pair" takes that fresh file back into the site, so a track Robin adds on Spotify shows in the archive search after his next deploy.
 
 The `Music Archive folder/` is not part of the website. So each deploy also sends a zip of it (without the private parts) to robingood.com/music/backup/, a spot no page links to and search engines are told to skip. The Wednesday job unpacks it here. Nobody has to remember to upload it.
 

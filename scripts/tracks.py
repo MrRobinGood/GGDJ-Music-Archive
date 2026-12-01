@@ -31,8 +31,19 @@ for p in data:
         print(pid, "FAILED", e, file=sys.stderr)
     time.sleep(1)
 
+# A playlist that did not answer this time keeps its last saved track list
+try:
+    old = json.load(open("docs/tracks.json", encoding="utf-8"))
+except Exception:
+    old = {}
+for p in data:
+    if p["id"] not in out and p["id"] in old:
+        out[p["id"]] = old[p["id"]]
+        print(p["id"], "kept the old list")
+
 if len(out) < len(data) * 0.9:
     sys.exit(f"Only {len(out)} of {len(data)} playlists answered. Keeping the old file.")
 
+out = {p["id"]: out[p["id"]] for p in data if p["id"] in out}
 json.dump(out, open("docs/tracks.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("saved", len(out), "playlists,", sum(len(v["tracks"]) for v in out.values()), "tracks")

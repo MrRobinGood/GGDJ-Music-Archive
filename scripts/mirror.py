@@ -142,6 +142,8 @@ def main():
     for name in names:
         if name.startswith("covers/"):
             continue  # the full-size covers below are better than the site's small copies
+        if name == "tracks.json":
+            continue  # GitHub makes its own, fresher, from Spotify every day (scripts/tracks.py)
         try:
             data = get(site(name))
         except Exception as e:

@@ -2,7 +2,7 @@ name: Save the track lists from Spotify
 
 on:
   schedule:
-    - cron: "17 10 2 * *"   # once a month, on the 2nd
+    - cron: "47 20 * * *"   # every day at 20:47 UTC (03:47 in Bangkok)
   workflow_dispatch:
 
 permissions:
