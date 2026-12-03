@@ -13,7 +13,7 @@
 <meta property="og:description" content="Deep house, funk, disco, chillout and more. All the Spotify playlists made by GG DJ.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<script src="assets/crate.js"></script>
+<script src="assets/crate.js?v=0.50"></script>
 <style>
 :root{--paper:#F7F4EE;--card:#fff;--ink:#1D1B18;--soft:#4A453E;--mute:#6B645A;--line:#E6DFD3;--accent:#A8481F;--wood:#2A2420;--wood2:#4A3E35;--cream:#F3EEE6}
 *{box-sizing:border-box;min-width:0}
@@ -168,6 +168,33 @@ header.top .intro{font-size:16px;line-height:1.45;max-width:640px}
 .infl .iy{font:800 13px 'Inter Tight',sans-serif;letter-spacing:.08em;color:#E7A27C}
 .infl b{font:800 17px/1.2 'Inter Tight',sans-serif;color:var(--cream)}
 .infl .in{margin-top:auto;font:italic 14px/1.35 'Source Serif 4',serif;color:#CFC6B8}
+/* 0.51: track search */
+.ts-arts{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}
+.ts-art{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--wood);color:#F3EEE6;border:2px solid var(--wood);border-radius:12px;padding:14px 18px;cursor:pointer;min-width:220px;font:inherit}
+.ts-art b{font:700 22px/1.1 'Inter Tight',sans-serif}
+.ts-art span{font:500 14px 'Inter Tight',sans-serif;color:#CFC4B6}
+.ts-art i{font:600 13px 'Inter Tight',sans-serif;font-style:normal;color:#E7A27C;margin-top:4px}
+.ts-art[aria-pressed="true"]{border-color:#E7A27C}
+.ts-art:hover{border-color:#E7A27C}
+.ts-list{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid #DDD5C8}
+.ts-list li{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:12px 0;border-bottom:1px solid #DDD5C8}
+.ts-t{flex:1 1 260px;min-width:0}
+.ts-t b{display:block;font:600 17px/1.25 'Inter Tight',sans-serif}
+.ts-t span{display:block;font-size:15px;color:var(--mute)}
+.ts-ws{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 300px}
+.ts-w{display:inline-flex;align-items:center;gap:8px;font:500 14px 'Inter Tight',sans-serif;color:var(--ink);background:#fff;border:1px solid #DDD5C8;border-radius:20px;padding:6px 14px 6px 6px;min-height:36px;cursor:pointer;text-decoration:none;max-width:100%}
+.ts-w:hover{border-color:var(--accent);color:var(--accent)}
+.ts-p{flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:10px;padding-left:2px;box-sizing:border-box}
+.ts-none{background:#fff;border:1px solid #DDD5C8;border-radius:12px;padding:18px 22px;margin:0 0 24px}
+.ts-none p{margin:4px 0}
+.ts-none a{color:var(--accent);font-weight:600}
+#ts-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--wood);padding:10px 14px;box-shadow:0 -6px 20px -8px rgba(0,0,0,.5)}
+.ts-bi{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.ts-bi iframe{flex:1;min-width:0;border:0;border-radius:12px;height:80px}
+.ts-bm{display:flex;flex-direction:column;font:500 13px 'Inter Tight',sans-serif;color:#CFC4B6;max-width:220px}
+.ts-bm a{color:#E7A27C;font-weight:600;text-decoration:none}
+.ts-x{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid #7A6C5F;background:none;color:#F3EEE6;font-size:20px;line-height:1;cursor:pointer}
+@media(max-width:600px){.ts-bm{display:none}.ts-art{min-width:0;flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -203,6 +230,98 @@ const TABS = [
 ];
 let AR = { top: [], map: {}, pl: {} };
 const val = (p, k) => k === 'year' ? String(Math.floor(p.sort / 100)) : (p[k] || 'No special place');
+
+// 0.51: search inside every track list (playlists and recorded sets)
+const TS = {
+  data: null, loading: false, err: false, art: null, artQ: '', all: false,
+  nz: s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’']/g, "'"),
+  hms: s => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(x).padStart(2, '0'); },
+  load() {
+    if (this.data || this.loading) return;
+    this.loading = true; this.err = false;
+    Promise.all([fetch('tracks.json', { cache: 'no-cache' }).then(r => r.json()), fetch('sets/', { cache: 'no-cache' }).then(r => r.text())]).then(([T, h]) => {
+      const rows = [], pub = {};
+      D.forEach(p => { pub[p.id] = p; });
+      Object.keys(T).forEach(pid => {
+        if (!pub[pid]) return;
+        (T[pid].tracks || []).forEach(t => {
+          const as = String(t.artists || '').split(/, /).map(s => s.trim()).filter(Boolean);
+          rows.push({ k: 'pl', a: as.join(', '), as, t: t.title || '', id: t.id, pid, pt: pub[pid].title });
+        });
+      });
+      const m = h.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/);
+      (m ? JSON.parse(m[1]) : []).forEach(s => {
+        const L = s.tracks || [], timed = L.length > 1 && L.slice(1).some(t => t[0] > 0);
+        L.forEach(t => {
+          const as = String(t[1] || '').split(/\s*,\s*|\s+&\s+|\s+feat\.?\s+|\s+ft\.?\s+/i).map(x => x.trim()).filter(Boolean);
+          rows.push({ k: 'set', a: t[1] || '', as, t: t[2] || '', sid: s.id, st: s.short || s.title, d: s.date, sec: timed ? t[0] : null });
+        });
+      });
+      rows.forEach(r => { r.n = this.nz(r.a + ' ' + r.t); r.na = r.as.map(this.nz); });
+      this.data = rows; this.loading = false; this.paint();
+    }).catch(() => { this.loading = false; this.err = true; this.paint(); });
+  },
+  paint() {
+    const box = document.getElementById('trk'); if (!box) return;
+    const raw = state.q.trim(), q = this.nz(raw);
+    if (!q) { box.innerHTML = ''; return; }
+    if (this.artQ !== raw) { this.art = null; this.all = false; this.artQ = raw; }
+    if (!this.data) {
+      this.load();
+      box.innerHTML = this.err ? '<p class="empty">The track lists did not load. Try again in a moment.</p>' : '<p class="meta" style="margin:0 0 20px">Looking inside every track list…</p>';
+      return;
+    }
+    const words = q.split(/\s+/);
+    // Artists whose name matches what was typed
+    const A = {};
+    if (q.length >= 2) this.data.forEach(r => r.as.forEach((a, i) => {
+      const na = r.na[i]; if (!na.includes(q)) return;
+      const o = A[na] = A[na] || { na, name: a, pl: new Set(), st: new Set(), n: 0 };
+      o.n++; (r.k === 'pl' ? o.pl : o.st).add(r.k === 'pl' ? r.pid : r.sid);
+      if (a !== a.toLowerCase() && o.name === o.name.toLowerCase()) o.name = a;
+    }));
+    const cards = Object.values(A).sort((a, b) => b.n - a.n).slice(0, 4);
+    // The whole phrase first. Only if that finds nothing, tracks with all the longer words in them
+    let rows = this.art ? this.data.filter(r => r.na.includes(this.art)) : this.data.filter(r => r.n.includes(q));
+    const near = !this.art && !rows.length;
+    const long = [...new Set(words.filter(w => w.length > 2))];
+    if (near && long.length > 1) rows = this.data.filter(r => long.every(w => r.n.includes(w)));
+    else if (near) rows = [];
+    // One line per track, with every place it sits
+    const G = {}, order = [];
+    rows.forEach(r => { const k = this.nz(r.a) + '|' + this.nz(r.t); if (!G[k]) { G[k] = { a: r.a, t: r.t, w: [] }; order.push(k); } else if (G[k].a === G[k].a.toLowerCase() && r.a !== r.a.toLowerCase()) { G[k].a = r.a; G[k].t = r.t; } G[k].w.push(r); });
+    let groups = order.map(k => G[k]);
+    groups.sort(this.art ? (a, b) => this.nz(a.t).localeCompare(this.nz(b.t)) : (a, b) => b.w.length - a.w.length || this.nz(a.a).localeCompare(this.nz(b.a)));
+    const plural = (n, a, b) => n + ' ' + (n === 1 ? a : b);
+    const cardH = cards.map(c => '<button class="ts-art" data-art="' + esc(c.na) + '" aria-pressed="' + (this.art === c.na) + '"><b>' + esc(c.name) + '</b><span>' +
+      [c.pl.size ? 'in ' + plural(c.pl.size, 'playlist', 'playlists') : '', c.st.size ? 'in ' + plural(c.st.size, 'recorded set', 'recorded sets') : ''].filter(Boolean).join(' · ') +
+      '</span><i>' + (this.art === c.na ? 'Showing all of them ✓' : 'Show all of them →') + '</i></button>').join('');
+    const where = r => r.k === 'pl'
+      ? '<button class="ts-w" data-sp="' + esc(r.id) + '" data-pid="' + esc(r.pid) + '" data-lab="' + esc(r.a + ' · ' + r.t) + '"><span class="ts-p" aria-hidden="true">▶</span>' + esc(r.pt) + '</button>'
+      : '<a class="ts-w" href="sets/#s-' + esc(r.sid) + (r.sec != null ? '&t=' + r.sec + '&w=track' : '') + '"><span class="ts-p" aria-hidden="true">▶</span>' + esc(r.st) + ' · set, ' + (r.d ? ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+r.d.slice(5, 7) - 1] + ' ' + r.d.slice(0, 4) : '') + (r.sec != null ? ' · at ' + this.hms(r.sec) : '') + '</a>';
+    const show = this.all ? groups : groups.slice(0, 40);
+    const list = show.map(g => '<li><div class="ts-t"><b>' + esc(g.t) + '</b><span>' + esc(g.a) + '</span></div><div class="ts-ws">' + g.w.map(where).join('') + '</div></li>').join('');
+    const nothing = (near || !groups.length) && !cards.length && !document.querySelector('#search-pl .card');
+    box.innerHTML = nothing
+      ? '<div class="ts-none"><p><b>Not in my playlists or sets yet.</b></p><p>Got a link to it? <a href="listeners-tracks/#send">Send it to me on Listener tracks →</a></p></div>' +
+        (groups.length ? '<div class="listhead"><h2>Close ones</h2><span class="meta">' + plural(groups.length, 'track has', 'tracks have') + ' those words</span></div><ol class="ts-list">' + list + '</ol>' +
+          (groups.length > show.length ? '<button class="btn" id="ts-more">Show all ' + groups.length + ' tracks</button>' : '') : '')
+      : (cardH ? '<p class="label">ARTISTS</p><div class="ts-arts">' + cardH + '</div>' : '') +
+        (groups.length ? '<div class="listhead"><h2>' + (this.art ? 'All the tracks by ' + esc(cards.find(c => c.na === this.art)?.name || '') : 'Tracks') + '</h2><span class="meta">' + plural(groups.length, 'track', 'tracks') + ' · press ▶ to play</span></div><ol class="ts-list">' + list + '</ol>' +
+          (groups.length > show.length ? '<button class="btn" id="ts-more">Show all ' + groups.length + ' tracks</button>' : '') : '');
+    box.querySelectorAll('[data-art]').forEach(b => b.onclick = () => { this.art = this.art === b.dataset.art ? null : b.dataset.art; this.all = false; this.paint(); });
+    const more = document.getElementById('ts-more'); if (more) more.onclick = () => { this.all = true; this.paint(); };
+    box.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => this.play(b.dataset.sp, b.dataset.pid, b.dataset.lab));
+  },
+  play(id, pid, lab) {
+    let bar = document.getElementById('ts-bar');
+    if (!bar) { bar = document.createElement('div'); bar.id = 'ts-bar'; document.body.appendChild(bar); }
+    const p = D.find(x => x.id === pid);
+    bar.innerHTML = '<div class="ts-bi"><iframe title="' + esc(lab) + '" src="https://open.spotify.com/embed/track/' + encodeURIComponent(id) + '?utm_source=generator" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>' +
+      '<div class="ts-bm"><span>From the playlist</span><a href="#p-' + esc(pid) + '">' + esc(p ? p.title : '') + ' →</a></div><button class="ts-x" aria-label="Close the player">×</button></div>';
+    bar.querySelector('.ts-x').onclick = () => bar.remove();
+  }
+};
 
 function home() {
   const q = state.q.trim().toLowerCase();
@@ -241,10 +360,10 @@ function home() {
     '</div></div>';
   app.innerHTML = BAR +
     '<div class="wrap"><header class="top"><div><h1>GG-DJ Music Archive</h1><p class="intro">GG-DJ is my name when I play music. Here are the DJ sets I recorded live, the Spotify playlists I made since 2020, and soon the tapes I made in my teens and early twenties.</p></div>' +
-    '<label class="search"><span>Search the archive</span><input id="q" type="search" aria-label="Search the archive" value="' + esc(state.q) + '" placeholder="A title, a place, a word like sunset"></label></header>' +
+    '<label class="search"><span>Search the archive</span><input id="q" type="search" aria-label="Search the archive" value="' + esc(state.q) + '" placeholder="An artist, a track, a playlist, a place"></label></header>' +
     '</div>' + (q ? '' : sources) + '<div class="wrap">' +
     (q
-      ? '<section><div class="listhead" style="margin-top:0"><h2>Search results</h2><div style="display:flex;gap:10px;align-items:center"><button class="btn" id="clear">Clear</button><span class="meta">' + found.length + ' of ' + D.length + '</span></div></div>' + (found.length ? '<div class="grid">' + found.map(card).join('') + '</div>' : '<p class="empty">Nothing found. Try another word.</p>') + '</section>'
+      ? '<section><div class="listhead" style="margin-top:0"><h2>Search results</h2><div style="display:flex;gap:10px;align-items:center"><button class="btn" id="clear">Clear</button></div></div><div id="trk"></div><div id="search-pl">' + (found.length ? '<div class="listhead"><h2>Playlists</h2><span class="meta">' + found.length + ' of ' + D.length + '</span></div><div class="grid">' + found.map(card).join('') + '</div>' : '') + '</div></section>'
       : '<section><p class="label">START HERE · THE MOST SAVED</p><div class="strip">' + top.map(card).join('') + '</div></section>') +
     '<section><p class="label">BROWSE BY</p><div class="tabs" role="tablist">' +
     TABS.map(([k, n, s]) => '<button role="tab" data-t="' + k + '" aria-selected="' + (state.tab === k) + '"><b>' + n + '</b><small>' + s + '</small></button>').join('') +
@@ -254,12 +373,13 @@ function home() {
     '<div class="crates"><div class="wrap"><h2>Playlist series</h2><p class="sub">Each row is one series, in the order I made them. Slide sideways to see them all.</p>' + shelves + '</div></div>' +
     '<div class="wrap"><section id="all"><div class="listhead"><h2>All ' + D.length + ' playlists</h2><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><a class="btn" href="#list">See them as a list</a><span class="meta">newest first</span></div></div>' +
     '<div class="grid">' + [...D].sort(byDate).map(card).join('') + '</div>' +
-    '</section><footer><span>GG-DJ Music Archive · Robin Good · Version 0.49</span><span>Every cover opens its playlist page, where you can play it.</span></footer></div>';
+    '</section><footer><span>GG-DJ Music Archive · Robin Good · Version 0.52</span><span>Every cover opens its playlist page, where you can play it.</span></footer></div>';
   const qi = document.getElementById('q');
   qi.addEventListener('input', e => { state.q = e.target.value; const pos = e.target.selectionStart; home(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); });
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { state.tab = b.dataset.t; state.sel = null; home(); });
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { state.sel = state.sel === b.dataset.g ? null : b.dataset.g; home(); const pk = document.getElementById('picked'); if (pk) pk.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   const c = document.getElementById('clear'); if (c) c.onclick = () => { state.q = ''; home(); };
+  TS.paint();
   const cl = document.getElementById('close'); if (cl) cl.onclick = () => { state.sel = null; home(); };
   app.querySelectorAll('.rowwrap').forEach(w => { const r = w.querySelector('.row'); w.querySelector('.l').onclick = () => r.scrollBy({ left: -480, behavior: 'smooth' }); w.querySelector('.r').onclick = () => r.scrollBy({ left: 480, behavior: 'smooth' }); });
   fillLT();
@@ -298,7 +418,7 @@ function page(id) {
     '<div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">' + Crate.btn(plItem(p), { label: 'Keep this playlist in my crate', dark: true }) + '<a href="' + sp(p.id) + '" style="color:#E7A27C;font:700 15px Inter Tight,sans-serif">Open in Spotify</a></div></div></div>' +
     ((AR.pl[p.id] || []).length ? '<h2>Artists in this one</h2><div class="arts">' + AR.pl[p.id].map(a => { const n = (AR.map[a] || [p.id]).length; return n > 1 ? '<a href="#a-' + encodeURIComponent(a) + '"><b>' + esc(a) + '</b><span class="meta">also in ' + (n - 1) + (n === 2 ? ' other playlist' : ' other playlists') + '</span></a>' : '<span><b>' + esc(a) + '</b><span class="meta">only here</span></span>'; }).join('') + '</div>' : '') +
     '<p class="invite"><b>Got a cool track you\'d like me to hear?</b> <a href="listeners-tracks/?from=' + encodeURIComponent('playlist: ' + p.title) + '#send">Send me a link.</a> I\'ll check it out, and if I like it, it shows up within 24 hours on <a href="listeners-tracks/">Listener tracks</a>.</p>' +
-    '<h2>If you like this one</h2><div class="near">' + near.map(x => '<a href="#p-' + esc(x.id) + '">' + cover(x) + '<span class="ttl" style="font-size:13px">' + esc(x.title) + '</span><span class="meta">' + esc(x.style) + '</span></a>').join('') + '</div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.49</span></footer></div></div>';
+    '<h2>If you like this one</h2><div class="near">' + near.map(x => '<a href="#p-' + esc(x.id) + '">' + cover(x) + '<span class="ttl" style="font-size:13px">' + esc(x.title) + '</span><span class="meta">' + esc(x.style) + '</span></a>').join('') + '</div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.52</span></footer></div></div>';
   document.getElementById('sur').onclick = () => { const r = D[Math.floor(Math.random() * D.length)]; location.hash = 'p-' + r.id; };
   window.scrollTo(0, 0);
 }
@@ -309,7 +429,7 @@ function listPage() {
   app.innerHTML = BAR + '<div class="wrap"><header class="top"><a href="#" class="sans" style="font-weight:700;text-decoration:none">← Back to the archive</a><h1 style="margin-top:18px">All ' + D.length + ' playlists in one table</h1><p class="intro">Click a column name to sort.</p></header>' +
     '<div class="tbox"><table><thead><tr><th class="thumb"></th>' + C.map(([k, l]) => '<th><button data-s="' + k + '"' + (state.sortBy === k ? ' aria-sort="' + (state.dir > 0 ? 'ascending' : 'descending') + '"' : '') + '>' + l + (state.sortBy === k ? (state.dir > 0 ? ' ↑' : ' ↓') : '') + '</button></th>').join('') + '</tr></thead><tbody>' +
     rows.map(p => '<tr><td><div class="thumb">' + cover(p) + '</div></td><td><a href="#p-' + esc(p.id) + '">' + esc(p.title) + '</a></td><td>' + esc(p.style) + '</td><td>' + esc(p.series) + '</td><td>' + esc(p.place) + '</td><td class="n">' + esc(p.date) + '</td><td class="n">' + p.songs + '</td><td class="n">' + p.saves + '</td></tr>').join('') +
-    '</tbody></table></div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.49</span></footer></div>';
+    '</tbody></table></div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.52</span></footer></div>';
   app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { const k = b.dataset.s; state.dir = state.sortBy === k ? -state.dir : (['title', 'style', 'series', 'place'].includes(k) ? 1 : -1); state.sortBy = k; listPage(); });
   window.scrollTo(0, 0);
 }

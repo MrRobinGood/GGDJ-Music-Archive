@@ -3,6 +3,9 @@
 (function(){
   if (window.Crate) return;
   var KEY = 'ggdj-crate';
+  // 0.50: the round button draws its sign, so it sits in the exact centre of the circle
+  var ICON_ADD = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="display:block"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+  var ICON_ON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="display:block"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var me = document.currentScript && document.currentScript.src || '';
   var BASE = me ? me.replace(/assets\/crate\.js.*$/, '') : '/music/';   // the /music/ folder
   var PAGE = BASE + 'my-crate/';
@@ -25,7 +28,7 @@
       opt = opt || {};
       var on = C.has(x);
       var cls = 'crate-b' + (opt.label ? ' crate-pill' : '') + (opt.dark ? ' dk' : '') + (opt.small ? ' sm' : '') + (on ? ' on' : '');
-      var txt = opt.label ? (on ? '✓ In your crate' : '+ ' + opt.label) : (on ? '✓' : '+');
+      var txt = opt.label ? (on ? '✓ In your crate' : '+ ' + opt.label) : (on ? ICON_ON : ICON_ADD);
       return '<button type="button" class="' + cls + '" data-crate="' + esc(JSON.stringify(x)) + '" data-label="' + esc(opt.label || '') + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Take out of my crate: ' : 'Keep in my crate: ') + esc(x.t) + '" title="' + (on ? 'In your crate. Press to take it out.' : 'Keep in my crate') + '">' + txt + '</button>';
     }
   };
@@ -47,7 +50,7 @@
       var x; try { x = JSON.parse(b.getAttribute('data-crate')); } catch(e){ return; }
       var on = C.has(x), lab = b.getAttribute('data-label');
       b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
-      b.textContent = lab ? (on ? '✓ In your crate' : '+ ' + lab) : (on ? '✓' : '+');
+      if (lab) b.textContent = on ? '✓ In your crate' : '+ ' + lab; else b.innerHTML = on ? ICON_ON : ICON_ADD;
       b.setAttribute('aria-label', (on ? 'Take out of my crate: ' : 'Keep in my crate: ') + (x.t || ''));
     });
     document.querySelectorAll('.sitebar nav').forEach(function(nav){
