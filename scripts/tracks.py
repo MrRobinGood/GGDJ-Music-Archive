@@ -19,8 +19,11 @@ for p in data:
         page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
         nd = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))
         ent = nd["props"]["pageProps"]["state"]["data"]["entity"]
+        srcs = (ent.get("coverArt") or {}).get("sources") or []
+        cover = max(srcs, key=lambda s: s.get("width") or 0)["url"] if srcs else ""
         out[pid] = {
             "title": p["title"],
+            "cover": cover,
             "tracks": [
                 {"title": t["title"], "artists": t["subtitle"], "seconds": round(t["duration"] / 1000), "id": t["uri"].split(":")[-1]}
                 for t in ent["trackList"]
