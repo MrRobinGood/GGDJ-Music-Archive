@@ -1,6 +1,7 @@
 {
  "3wqVPfxGsTyZBZNbOcim5d": {
   "title": "Pepe Carranza",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843f2079d5994856701fcc1c5c",
   "tracks": [
    {
     "title": "BADMAN",
@@ -432,6 +433,7 @@
  },
  "5luiXwnKxCezyQHwLu2i8L": {
   "title": "SantoDomingo",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e025bb498cde9b8203b00e3fd1eab67616d00001e025d7c49d386ea8aee16ec280fab67616d00001e02bd06ade50defde190700e3a6ab67616d00001e02c02e65ff747b95a7a9a1bc38",
   "tracks": [
    {
     "title": "Soulfully Yours",
@@ -714,12 +716,25 @@
     "artists": "Nuyorican Soul",
     "seconds": 487,
     "id": "4CmJBCfXvt1937p1Ii5q7S"
+   },
+   {
+    "title": "Still",
+    "artists": "Commodores",
+    "seconds": 225,
+    "id": "4spErQWs900r6GUJaX6kvk"
    }
   ]
  },
  "2TLwdFzpLpE4Pq1ZRhPExR": {
   "title": "Love Epiphany",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84cca93fcba31dcb5084b20b91",
   "tracks": [
+   {
+    "title": "Summer Madness",
+    "artists": "Kool & The Gang",
+    "seconds": 484,
+    "id": "6RbwZceUU2MAnXWfa1sbsU"
+   },
    {
     "title": "Barry's Love (Part 2)",
     "artists": "The Love Unlimited Orchestra",
@@ -727,10 +742,34 @@
     "id": "5VIiwRWRWkUNTygFaEN57e"
    },
    {
+    "title": "Baby Blues",
+    "artists": "The Love Unlimited Orchestra",
+    "seconds": 341,
+    "id": "7EKzp7foGpJ4QXNszz5Kcb"
+   },
+   {
+    "title": "Playing Your Game, Baby",
+    "artists": "Barry White",
+    "seconds": 433,
+    "id": "6dwMebV6lVtwFiecdb8aSD"
+   },
+   {
+    "title": "Midnight And You",
+    "artists": "The Love Unlimited Orchestra",
+    "seconds": 315,
+    "id": "5wYvIOCzop30diGfOC2pQA"
+   },
+   {
     "title": "And Don't You Say No",
     "artists": "Roy Ayers",
     "seconds": 204,
     "id": "5CMjTh5RhPt5WkvcDvCaqw"
+   },
+   {
+    "title": "Barry's Theme",
+    "artists": "The Love Unlimited Orchestra",
+    "seconds": 270,
+    "id": "0csNIJiv2EiOGgX1zfVm0j"
    },
    {
     "title": "Oh Love, Well We Finally Made It",
@@ -745,22 +784,28 @@
     "id": "49laJW6ENyr70qdlLNh3tr"
    },
    {
+    "title": "Love's Holiday",
+    "artists": "Earth, Wind & Fire",
+    "seconds": 263,
+    "id": "2Am4TMJcqfQtr79278nZjj"
+   },
+   {
     "title": "Affirmation",
     "artists": "George Benson",
     "seconds": 419,
     "id": "2kGYICRGk3zoeuNPbstu6b"
    },
    {
+    "title": "After The Dance",
+    "artists": "Marvin Gaye",
+    "seconds": 280,
+    "id": "0m6i2lZNgIV4OOyEkFlKFz"
+   },
+   {
     "title": "Sum Luv - 2-Step Mix Full Vocal Version",
     "artists": "Envee, Ania Szarmach, Zed Bias",
     "seconds": 379,
     "id": "1NLJlL1cPdyW5nAkMNxSa7"
-   },
-   {
-    "title": "Barry's Theme",
-    "artists": "The Love Unlimited Orchestra",
-    "seconds": 270,
-    "id": "0csNIJiv2EiOGgX1zfVm0j"
    },
    {
     "title": "The Secret Garden (Sweet Seduction Suite)",
@@ -781,6 +826,18 @@
     "id": "1MAh0ZJOP0QZdqfR2Pu9tb"
    },
    {
+    "title": "Free",
+    "artists": "Deniece Williams",
+    "seconds": 357,
+    "id": "5aPVQqYEEZKREbFRxLiAp5"
+   },
+   {
+    "title": "For the Love of You, Pts. 1 & 2",
+    "artists": "The Isley Brothers",
+    "seconds": 340,
+    "id": "7teF2kwC3GL00mQfwtxzo9"
+   },
+   {
     "title": "I'm Gonna Love You Just A Little More Baby",
     "artists": "Barry White",
     "seconds": 432,
@@ -793,34 +850,58 @@
     "id": "58pGIdk20zfAhZmhkt1asp"
    },
    {
-    "title": "Settle In",
-    "artists": "Jeff Dougler & Balu",
-    "seconds": 363,
-    "id": "6awS9xRej4jKZZKR4E2Ka2"
+    "title": "I'm Back for More",
+    "artists": "Al Johnson, Jean Carn",
+    "seconds": 309,
+    "id": "2zC0uKFfERvtOYNKendhEs"
    },
    {
-    "title": "Bossa Flow",
-    "artists": "Funkyloco",
-    "seconds": 370,
-    "id": "7d8qWh05jWucYWsI0z1Y7Z"
+    "title": "Three Times A Lady",
+    "artists": "Commodores",
+    "seconds": 217,
+    "id": "0XNeANPI5Ru5u6gmmunWdS"
    },
    {
-    "title": "Dance For Me - Ezel Remix",
-    "artists": "Mothers Favorite Child, Saeeda Wright, Ezel",
-    "seconds": 436,
-    "id": "24AI5gvPL7FWctj3YOUECk"
+    "title": "Soft And Easy",
+    "artists": "The Blackbyrds",
+    "seconds": 267,
+    "id": "7Jow20KM9Dq2sTtlId0eFz"
    },
    {
-    "title": "Jackin Bossa - Original Mix",
-    "artists": "Raffaele Ciavolino",
-    "seconds": 290,
-    "id": "6DT1gpePkCAiT9DwJEbeHt"
+    "title": "Where Is the Love - 2026 Remaster",
+    "artists": "Roberta Flack, Donny Hathaway",
+    "seconds": 167,
+    "id": "7icLUDj0TkXzqXTle2EZaC"
    },
    {
-    "title": "Beijo 2.0 - Famous Rebel Extended Mix",
-    "artists": "Don Welch",
-    "seconds": 498,
-    "id": "4ycnvy9c62FLKvi8lVEpol"
+    "title": "Nights Over Egypt",
+    "artists": "The Jones Girls",
+    "seconds": 280,
+    "id": "68VCCqeujyd3SqmYAWB0lZ"
+   },
+   {
+    "title": "September When I First Met You",
+    "artists": "Barry White",
+    "seconds": 415,
+    "id": "1cmNFXE2qOhgUmWotXNjso"
+   },
+   {
+    "title": "It's Ecstasy When You Lay Down Next To Me",
+    "artists": "Barry White",
+    "seconds": 418,
+    "id": "3QXNBUYJX2aekx6mHQ14GZ"
+   },
+   {
+    "title": "Can't Hide Love",
+    "artists": "Earth, Wind & Fire",
+    "seconds": 250,
+    "id": "6hsQO3hz648zS7t2QyUpfz"
+   },
+   {
+    "title": "Easy",
+    "artists": "Commodores",
+    "seconds": 257,
+    "id": "351fwrWO6CkL7Knl94qKye"
    },
    {
     "title": "Never, Never Gonna Give Ya Up",
@@ -829,231 +910,70 @@
     "id": "3pepZAOvUCBt3qWi9Ax6Aq"
    },
    {
-    "title": "Little L - Dave Lee Disco Reblend",
-    "artists": "Jamiroquai, Dave 'Love' Lee",
-    "seconds": 430,
-    "id": "4Oj81LU2q8AZN314hPXgs6"
+    "title": "You're so Good to Me",
+    "artists": "Curtis Mayfield",
+    "seconds": 415,
+    "id": "6Kp8JhZVCmL20H8Wd7Rs2E"
    },
    {
-    "title": "We Spread Love - Original Mix",
-    "artists": "HP Vince",
-    "seconds": 411,
-    "id": "6i9ouQJaQ5vQg6HXijUbxy"
+    "title": "That's the Way of the World",
+    "artists": "Earth, Wind & Fire",
+    "seconds": 345,
+    "id": "4BNhasx75KbS10jHq3VZTz"
    },
    {
-    "title": "Bumpin (Love Is The Key)",
-    "artists": "Paul Lyons",
-    "seconds": 347,
-    "id": "278MRpKhG1nY2mlXCCILn1"
+    "title": "Darlin' Darlin' Baby (Sweet, Tender, Love)",
+    "artists": "The O'Jays",
+    "seconds": 256,
+    "id": "2gdvXdZatpwlUM1bfTzwxi"
    },
    {
-    "title": "By My Side - Backup Plan Extended Remix",
-    "artists": "Audio Jacker, Backup Plan",
-    "seconds": 365,
-    "id": "1Jf1skkrKgBnunPJG3gsmU"
+    "title": "Flowers",
+    "artists": "The Emotions",
+    "seconds": 268,
+    "id": "3zJ7TxGvfjwwyyWwqkd48n"
    },
    {
-    "title": "All I Want - Original Mix",
-    "artists": "Babs Presents",
-    "seconds": 429,
-    "id": "2LP6zBQNR4669aSc73c05y"
+    "title": "Sail On",
+    "artists": "Commodores",
+    "seconds": 240,
+    "id": "2XMjijS8aVAP1ztyNpVEy8"
    },
    {
-    "title": "The Sun Will Rise Again - Cafe 432 Remix",
-    "artists": "Ronnie Herel, Kenny Thomas, Cafe 432",
-    "seconds": 349,
-    "id": "0sWtQZMnCROY6HluqacbEb"
+    "title": "São Paulo - 2018 Remaster",
+    "artists": "CHIC",
+    "seconds": 304,
+    "id": "5q1V1U6FMWAFhBKVOeFG7T"
    },
    {
-    "title": "New York - In Da House Session Mix",
-    "artists": "Jamie Lewis, Carlos Yedra, Marc Evans",
-    "seconds": 484,
-    "id": "1uOSxnOJGL9iQTQBwN9bui"
+    "title": "Walking In Rhythm",
+    "artists": "The Blackbyrds",
+    "seconds": 255,
+    "id": "6lBOzYGkoPJz4tte6J4g0N"
    },
    {
-    "title": "Another Star - Disko Junkie Remix",
-    "artists": "Discotron, HP Vince, Disko Junkie",
-    "seconds": 225,
-    "id": "50IMVZ9Ac6IvGnYFfj3tRI"
+    "title": "What Cha Gonna Do With My Lovin'",
+    "artists": "Stephanie Mills",
+    "seconds": 247,
+    "id": "7aWlIvlA3FoH51yekCpCau"
    },
    {
-    "title": "Back For You - Mana's Dub",
-    "artists": "Crackazat",
-    "seconds": 467,
-    "id": "59zLrgvlmMZoCZKrgDhNOm"
+    "title": "You Know How to Love Me - Long Version",
+    "artists": "Phyllis Hyman",
+    "seconds": 454,
+    "id": "5UPnA3gKdiv79CxJmG0TaH"
    },
    {
-    "title": "FIKA",
-    "artists": "Hans Göran",
-    "seconds": 284,
-    "id": "4tp2423F48qeBgFPEth4UD"
-   },
-   {
-    "title": "Love Yourself - Rightside & Mark Di Meo Remix",
-    "artists": "Soulista, Rona Ray, Rightside, Mark Di Meo",
-    "seconds": 457,
-    "id": "1oLjukuvoT5U40y9YNO2X0"
-   },
-   {
-    "title": "Warning - Original Mix",
-    "artists": "Terry Hunter, Reelsoul, DJ Spen, Rona Ray",
-    "seconds": 484,
-    "id": "1JwtwYvAF0CSsWdHe5Xcp6"
-   },
-   {
-    "title": "New Things (Eric Kupper Remix)",
-    "artists": "Michal Martyniuk, Eric Kupper, YaniKa",
-    "seconds": 377,
-    "id": "21MaZOysLgNhO0MjWezOiX"
-   },
-   {
-    "title": "Get It - Melohman Remix",
-    "artists": "Iban Montoro, Jazzman Wax, Melohman",
-    "seconds": 398,
-    "id": "4QJvrfvJ4yHI1bxkiXw2Xm"
-   },
-   {
-    "title": "N95",
-    "artists": "Kendrick Lamar",
-    "seconds": 196,
-    "id": "0fX4oNGBWO3dSGUZcVdVV2"
-   },
-   {
-    "title": "Baiser Sucre - Yohan Esprada Sweet Deep Mix",
-    "artists": "Mademoiselle Lorena, Yohan Esprada",
-    "seconds": 429,
-    "id": "2pw0ELEce3dNv0RhloSiT8"
-   },
-   {
-    "title": "Sax Stuff - 'Classic Disco' Mix",
-    "artists": "Angelo Ferreri, Seph Martin, Jay Vegas",
-    "seconds": 191,
-    "id": "2eorijGP10AotVwZw1xGmI"
-   },
-   {
-    "title": "Feels so Good",
-    "artists": "Dave Kurtis",
-    "seconds": 272,
-    "id": "2YzGPKR6ElAEzkeJ6smMSD"
-   },
-   {
-    "title": "Get On The Good Foot, Pt. 1 - Single Version",
-    "artists": "James Brown",
-    "seconds": 210,
-    "id": "738VP3uV3ENOVVmXmJGuWS"
-   },
-   {
-    "title": "Give It Up Or Turnit A Loose",
-    "artists": "James Brown, The J.B.'s",
-    "seconds": 370,
-    "id": "01MPguc1PHQc7Lu5EvNe5E"
-   },
-   {
-    "title": "Funky Drummer - Pt. 1 & 2",
-    "artists": "James Brown",
-    "seconds": 554,
-    "id": "3aKAWpT1cacBXiGK2Xbb0W"
-   },
-   {
-    "title": "Honky Tonk - Pt. 1",
-    "artists": "The James Brown Soul Train",
-    "seconds": 185,
-    "id": "0XzJdvWQ3Pyp9rlryCmvyH"
-   },
-   {
-    "title": "Hot Pants Road",
-    "artists": "James Brown",
-    "seconds": 186,
-    "id": "2CRM2fTUscEvspOfe5S7Eg"
-   },
-   {
-    "title": "I Got Ants In My Pants (And I Want To Dance)",
-    "artists": "James Brown",
-    "seconds": 446,
-    "id": "4K9Qgsp2HpLcVChiCeaBl8"
-   },
-   {
-    "title": "I Got You (I Feel Good)",
-    "artists": "James Brown, James Brown & The Famous Flames",
-    "seconds": 166,
-    "id": "2LZdFnXIXuky0S0Jhdl4Qz"
-   },
-   {
-    "title": "Get Ready for the Get Down - Re-Edit",
-    "artists": "Mad Funk",
-    "seconds": 365,
-    "id": "4PhTHugdEOR7zKgyEkc25K"
-   },
-   {
-    "title": "Wanna Dance - Original Mix",
-    "artists": "Jay Vegas",
-    "seconds": 379,
-    "id": "6Cg3f4TrbIZiAlQUgWqsNi"
-   },
-   {
-    "title": "Are You Ready",
-    "artists": "Mason, The Masonettes",
-    "seconds": 204,
-    "id": "64hPYLrQxGu3Z2MzuVOXUS"
-   },
-   {
-    "title": "My Feelings for You - Mercer Extended Remix",
-    "artists": "Avicii, Sebastien Drums, Mercer",
-    "seconds": 351,
-    "id": "5bx3KZMSoPWlhQrEVXyh3T"
-   },
-   {
-    "title": "Twilight",
-    "artists": "John De La Noise",
-    "seconds": 364,
-    "id": "4jwtW8XMpp97QPv3NhPXtU"
-   },
-   {
-    "title": "Waves - Extended Mix",
-    "artists": "Low Steppa",
-    "seconds": 338,
-    "id": "1jmJS3dtD7OCx2ZoRO2y1f"
-   },
-   {
-    "title": "Ladida (My Heart Goes Boom)",
-    "artists": "Kool Kat, ILIRA",
-    "seconds": 173,
-    "id": "6mecN6l6F2TLqSEdlTUsjO"
-   },
-   {
-    "title": "Wait - Extended Mix",
-    "artists": "Illyus Barrientos, Phebe Edwards",
-    "seconds": 392,
-    "id": "1dHCMCRvSVlNKjyEnxyiYu"
-   },
-   {
-    "title": "Git Outta My House",
-    "artists": "Sugarstarr",
-    "seconds": 197,
-    "id": "6doLMBZiN30dJfW04G1AYM"
-   },
-   {
-    "title": "Philosophy Of Dance - Club Mix",
-    "artists": "Mauro MBS",
-    "seconds": 575,
-    "id": "3TGiDQ8wt0u0XPlQtrRtI5"
-   },
-   {
-    "title": "Jaegermeister - Original Mix",
-    "artists": "Machomovers",
-    "seconds": 414,
-    "id": "2O3gS3HKRBQZE6nhGXOazg"
-   },
-   {
-    "title": "Jaegermeister",
-    "artists": "Machomovers, Tyree Cooper",
-    "seconds": 358,
-    "id": "0v5yULDqpVH9jKlCboEGI3"
+    "title": "Sun Goddess",
+    "artists": "Ramsey Lewis",
+    "seconds": 508,
+    "id": "1WSW4VT8o81I4XIHINIXvC"
    }
   ]
  },
  "0O7HGVEflk0LRCEJKDdETj": {
   "title": "Tribu 38 · GG All Stars (Dec 29 2023)",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84508847265d955e97345e69c6",
   "tracks": [
    {
     "title": "Money - Original Mix",
@@ -1347,6 +1267,7 @@
  },
  "7u3UNCN0jfrOoLKAaxja9c": {
   "title": "SLM-54 Dia de Los Muertos Vivos",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e02347493c1bcc86c0dd4db75bcab67616d00001e023faa9e4e0adc8dce91ffc88aab67616d00001e02e2af311180fe05d3ea7e4495ab67616d00001e02f82617c010e96727ce6a4363",
   "tracks": [
    {
     "title": "Destination",
@@ -1712,6 +1633,7 @@
  },
  "4DeaZ56MxiDFsgHOIHQmsR": {
   "title": "AZ-3 Soulful House",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e02671db5168f16dced71c5a7caab67616d00001e02833c54aac7a6986ad6a4daf8ab67616d00001e02a4979284fda1e1984cae2b01cb2ea3ac47cedac444f5be5ee80ed87ea05940c0",
   "tracks": [
    {
     "title": "Shades of Division",
@@ -2114,11 +2036,18 @@
     "artists": "Jody Watley, Roy Ayers, Masters At Work",
     "seconds": 543,
     "id": "6lww8B4DXiabN4xbyoYjP6"
+   },
+   {
+    "title": "Warning - Original Mix",
+    "artists": "Terry Hunter, Reelsoul, DJ Spen, Rona Ray",
+    "seconds": 484,
+    "id": "1JwtwYvAF0CSsWdHe5Xcp6"
    }
   ]
  },
  "5AFaDl166DynsPVPqPJvic": {
   "title": "Animalunga",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da841bdf0c7873110c9073681b05",
   "tracks": [
    {
     "title": "Barry's Love (Part 1)",
@@ -2436,6 +2365,7 @@
  },
  "53HoUJgvsauYoykw4lZ9GY": {
   "title": "Funky Disco Banger",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da849f897329be82cd6e30f764f6",
   "tracks": [
    {
     "title": "Getaway",
@@ -3041,6 +2971,7 @@
  },
  "46zB5yB9rJZuSiR1zCUl1I": {
   "title": "Spring End · Beach House DJ Set",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847fa24804f866856797ab7331",
   "tracks": [
    {
     "title": "Maybe in May - The Reflex Revision",
@@ -3340,6 +3271,7 @@
  },
  "3qVIespmpvos8pHkj409YH": {
   "title": "EWF like you've never heard 'em before",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e023077fa79edc0aa59f40ef7dfab67616d00001e023e716266190c38e929f209cfab67616d00001e0253090f75cc45d3e5c3d2acb3ab67616d00001e0286f744ce16c45aa005d84fb6",
   "tracks": [
    {
     "title": "You Want My Love",
@@ -3400,11 +3332,18 @@
     "artists": "Victoria Monét, Earth, Wind & Fire, Hazel Monét",
     "seconds": 218,
     "id": "2BoSvqAkYFcV9eO2j8b9po"
+   },
+   {
+    "title": "Beijo 2.0 - Famous Rebel Extended Mix",
+    "artists": "Don Welch",
+    "seconds": 498,
+    "id": "4ycnvy9c62FLKvi8lVEpol"
    }
   ]
  },
  "2KqexgojuEgvbXixd9PN24": {
   "title": "Quartieri Holbox",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0208c5860fad1d317338537d35ab67616d00001e021971547632724010854b1d03ab67616d00001e02542e1fd5e3005ab1b31fdc38ab67616d00001e025746197b80dbd6aadbf5774f",
   "tracks": [
    {
     "title": "Come saprei",
@@ -3626,6 +3565,7 @@
  },
  "1bS10HcbWyBqrpLGoouUqU": {
   "title": "Afro-Latin House #1 · Set 2022",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e1cfc1674d82373427de5092",
   "tracks": [
    {
     "title": "Want Me Back - Jimpster Jazz'd Up Remix",
@@ -3865,6 +3805,7 @@
  },
  "5PWZnxyiCc6HYPN50gS25K": {
   "title": "Nu-Disco Dance #01",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840cda75be82ca04b0a2cf3689",
   "tracks": [
    {
     "title": "1970 - Club Mix",
@@ -4087,11 +4028,18 @@
     "artists": "Timo Tapani",
     "seconds": 342,
     "id": "3gcdWaphiG8gUKHMWYZWg8"
+   },
+   {
+    "title": "Ladida (My Heart Goes Boom)",
+    "artists": "Kool Kat, ILIRA",
+    "seconds": 173,
+    "id": "6mecN6l6F2TLqSEdlTUsjO"
    }
   ]
  },
  "0xU57CSHN9VWRYv9ig1vBU": {
   "title": "Comeback",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840c2570af694cd7ac42d6b576",
   "tracks": [
    {
     "title": "Muniaka Club",
@@ -4295,6 +4243,7 @@
  },
  "50TdZvQwx2hDq9IPEVfqjF": {
   "title": "Tribu Anniversary · 80's Dance",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e025a5c8b69704d38b3e4d128daab67616d00001e026b44fa8f5415cc4c945117beab67616d00001e02721aa94703c1a94c735aacd0ab67616d00001e0299d424b0873a9a714279a9f3",
   "tracks": [
    {
     "title": "Can You Feel It",
@@ -4414,6 +4363,7 @@
  },
  "1oDg9pJTqNHlqL30sJsHdL": {
   "title": "Golden Oldies",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0206d6178e09b5a3d5cfe00393ab67616d00001e02203b181d570b40f0bd6cbccbab67616d00001e029060a2c0a01366ee03274597ab67616d00001e02e5cbc5be4975955edb884bea",
   "tracks": [
    {
     "title": "See You Later, Alligator",
@@ -4702,11 +4652,24 @@
     "artists": "G.Q.",
     "seconds": 236,
     "id": "0QsY5Bk7VMOkWQwxGWPfWT"
+   },
+   {
+    "title": "Are You Ready",
+    "artists": "Mason, The Masonettes",
+    "seconds": 204,
+    "id": "64hPYLrQxGu3Z2MzuVOXUS"
+   },
+   {
+    "title": "Another Star - Disko Junkie Remix",
+    "artists": "Discotron, HP Vince, Disko Junkie",
+    "seconds": 225,
+    "id": "50IMVZ9Ac6IvGnYFfj3tRI"
    }
   ]
  },
  "12I6KlZlWIZ0BrkTD74P2C": {
   "title": "Salma 201",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e02040041664d090100c360f87dab67616d00001e02585f296c89a90cfe9a8cfac4ab67616d00001e02a92e1987db828e943782424cab67616d00001e02b664b61599f9e437c2b108b6",
   "tracks": [
    {
     "title": "Aspirations",
@@ -4928,6 +4891,7 @@
  },
  "6Wc92lGUJfD6ofBAosDSIC": {
   "title": "Love Songs from Italy",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0207e99d6e552a2238509f2b37ab67616d00001e027d8557eeace36b0173a5732eab67616d00001e02b4073608bb4d4b3e6a4c4069ab67616d00001e02fd16324507e4dd4c6c042fa5",
   "tracks": [
    {
     "title": "Domenica Bestiale",
@@ -5155,6 +5119,7 @@
  },
  "2Hu9U6oHjZjnvI2Y0DXHSt": {
   "title": "Philly Grooves",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e023db00ab050456d28ccd87478ab67616d00001e027afd272e8496723a295239c3ab67616d00001e029d5efc23455ec2ea91694612ab67616d00001e02c129b7e46bb0d8b054dae51f",
   "tracks": [
    {
     "title": "Gymnastics",
@@ -5245,11 +5210,18 @@
     "artists": "MFSB",
     "seconds": 391,
     "id": "5z4nkvS22pizYlLRsTRTka"
+   },
+   {
+    "title": "Are You Ready",
+    "artists": "Mason, The Masonettes",
+    "seconds": 204,
+    "id": "64hPYLrQxGu3Z2MzuVOXUS"
    }
   ]
  },
  "3FotsLPMV2dwZLHHTHOIA3": {
   "title": "Deep Jazzy Grooves",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0212a63e7a64235feb1430d87fab67616d00001e0234179c6fda0b43db74ac4a3fab67616d00001e0256cc85e7683391747524cef7ab67616d00001e02fbadf75cb043fb61e74652d6",
   "tracks": [
    {
     "title": "Rive Gauche",
@@ -5310,11 +5282,18 @@
     "artists": "Kerri Chandler",
     "seconds": 371,
     "id": "1COjGeBv1CpaOZZGJ2MuUm"
+   },
+   {
+    "title": "Back For You - Mana's Dub",
+    "artists": "Crackazat",
+    "seconds": 467,
+    "id": "59zLrgvlmMZoCZKrgDhNOm"
    }
   ]
  },
  "2Mq0wQKdN3IuwlushPnsNU": {
   "title": "Tabasco Band Style · Dance 80s",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0219511f3124e556931e3ac4a4ab67616d00001e023579958d5e36186415ae669cab67616d00001e023c8da54a658d1043354af0c8ab67616d00001e02c14e791daae81acecfeadded",
   "tracks": [
    {
     "title": "Give Me Love",
@@ -5392,6 +5371,7 @@
  },
  "3K9NXXaAHsRCF0iuTQePAO": {
   "title": "Dance Instrumental",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e024503042fb2e74562ced4c8ecab67616d00001e02a20cd9bf4bfffbd84d06d610ab67616d00001e02a91eb5177590f00b0ebef1caab67616d00001e02de7e0cccf7eb6daa1f00ac5e",
   "tracks": [
    {
     "title": "Open Up",
@@ -5481,6 +5461,7 @@
  },
  "2qPByv9yCPwfx4dhcShD3X": {
   "title": "House Feeling",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0214c7dd72860ca74b3eda639eab67616d00001e0214e2efbaf24234d20501bf3fab67616d00001e025a1ea569c0588180fbe6d6baab67616d00001e02b224c9af246598f05ca418ad",
   "tracks": [
    {
     "title": "House Feeling",
@@ -5552,6 +5533,7 @@
  },
  "65ar0XSF3dTeGsPHxubbmc": {
   "title": "Soulful",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e02133d4c988f11b76bbd5f2615ab67616d00001e02173e66dd43f248427b4451deab67616d00001e025bccd7f4e2cb564d1a361418ab67616d00001e02e84096006fbb89577a335b35",
   "tracks": [
    {
     "title": "Shinjuku Strut",
@@ -5672,11 +5654,66 @@
     "artists": "Funkatomic, Derrick Mckenzie, Tracy Hamlin",
     "seconds": 470,
     "id": "64RnprTdNqYTlGwIMRLCZG"
+   },
+   {
+    "title": "New York - In Da House Session Mix",
+    "artists": "Jamie Lewis, Carlos Yedra, Marc Evans",
+    "seconds": 484,
+    "id": "1uOSxnOJGL9iQTQBwN9bui"
+   },
+   {
+    "title": "FIKA",
+    "artists": "Hans Göran",
+    "seconds": 284,
+    "id": "4tp2423F48qeBgFPEth4UD"
+   },
+   {
+    "title": "Love Yourself - Rightside & Mark Di Meo Remix",
+    "artists": "Soulista, Rona Ray, Rightside, Mark Di Meo",
+    "seconds": 457,
+    "id": "1oLjukuvoT5U40y9YNO2X0"
+   },
+   {
+    "title": "Sax Stuff - 'Classic Disco' Mix",
+    "artists": "Angelo Ferreri, Seph Martin, Jay Vegas",
+    "seconds": 191,
+    "id": "2eorijGP10AotVwZw1xGmI"
+   },
+   {
+    "title": "New Things (Eric Kupper Remix)",
+    "artists": "Michal Martyniuk, Eric Kupper, YaniKa",
+    "seconds": 377,
+    "id": "21MaZOysLgNhO0MjWezOiX"
+   },
+   {
+    "title": "We Spread Love - Original Mix",
+    "artists": "HP Vince",
+    "seconds": 411,
+    "id": "6i9ouQJaQ5vQg6HXijUbxy"
+   },
+   {
+    "title": "All I Want - Original Mix",
+    "artists": "Babs Presents",
+    "seconds": 429,
+    "id": "2LP6zBQNR4669aSc73c05y"
+   },
+   {
+    "title": "The Sun Will Rise Again - Cafe 432 Remix",
+    "artists": "Ronnie Herel, Kenny Thomas, Cafe 432",
+    "seconds": 349,
+    "id": "0sWtQZMnCROY6HluqacbEb"
+   },
+   {
+    "title": "Dance For Me - Ezel Remix",
+    "artists": "Mothers Favorite Child, Saeeda Wright, Ezel",
+    "seconds": 436,
+    "id": "24AI5gvPL7FWctj3YOUECk"
    }
   ]
  },
  "3voVnwFzXGrFX75tvXQNzk": {
   "title": "Tabasco Latin Rhythms #1 · Salsero",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846be2b6b17f9e54b3a37cf0d0",
   "tracks": [
    {
     "title": "Habriendo El Dominate",
@@ -5916,6 +5953,7 @@
  },
  "40kOUeCf6vGrymXXEzBC80": {
   "title": "Full House",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0219738d83b4169c233fad51edab67616d00001e02294f6bb5128300e2ff7f0350ab67616d00001e02465860d14dabd91ede9269edab67616d00001e02abcbe8c5d34af3faa5f1e6b2",
   "tracks": [
    {
     "title": "I'm Going Out - Extended Mix",
@@ -6186,11 +6224,18 @@
     "artists": "Cerrone, Kongas",
     "seconds": 926,
     "id": "6bsMtBSjktKRRPhlrjSizn"
+   },
+   {
+    "title": "Wanna Dance - Original Mix",
+    "artists": "Jay Vegas",
+    "seconds": 379,
+    "id": "6Cg3f4TrbIZiAlQUgWqsNi"
    }
   ]
  },
  "6m7f0BOcDe62kyj6uXAiXP": {
   "title": "Jazzy",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e024b9eba591f8893623465d7a8ab67616d00001e026fdf68ec543a509a47787d9fab67616d00001e02e4d0f5f2e1fe5fbbb5ff0588ab67616d00001e02e4f8de1cf0e42bc9427c0cac",
   "tracks": [
    {
     "title": "Cantaloupe Island",
@@ -6341,11 +6386,18 @@
     "artists": "Yambu",
     "seconds": 273,
     "id": "12euobg229R5b9cY1d6RH8"
+   },
+   {
+    "title": "Get It - Melohman Remix",
+    "artists": "Iban Montoro, Jazzman Wax, Melohman",
+    "seconds": 398,
+    "id": "4QJvrfvJ4yHI1bxkiXw2Xm"
    }
   ]
  },
  "1E0fWbZuHMc9a0RUfhnQGS": {
   "title": "Phenix · Tabasco SuperBrass #1",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84c3c54c026dc5b2f3967d4995",
   "tracks": [
    {
     "title": "Return of the Puma",
@@ -6622,11 +6674,18 @@
     "artists": "The Realm, Atjazz, Kelli Sae",
     "seconds": 479,
     "id": "0DaiVUyyZURD3s9nvVKdJc"
+   },
+   {
+    "title": "Get Ready for the Get Down - Re-Edit",
+    "artists": "Mad Funk",
+    "seconds": 365,
+    "id": "4PhTHugdEOR7zKgyEkc25K"
    }
   ]
  },
  "1dt9kgK92FBDp82hLsJLAX": {
   "title": "Deep House Grooves #15 · Charcos",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845f7e0bef6887c788de282be5",
   "tracks": [
    {
     "title": "Love You So",
@@ -6830,6 +6889,7 @@
  },
  "0sojxKKnk9hthB3xnVURLh": {
   "title": "Deep House Grooves #17 · Phonky DJ",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845b1a916dc089c89f7830778b",
   "tracks": [
    {
     "title": "Music of Life",
@@ -7039,6 +7099,7 @@
  },
  "0lmUEKlAKhvoM3mfvyLK7u": {
   "title": "Deep House Grooves #19 · FrisbyNaix",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8460fb0faaa968007c7bfe8a08",
   "tracks": [
    {
     "title": "Addicted - Vocal Mix",
@@ -7242,6 +7303,7 @@
  },
  "4s7eO9sD5AxoQK1JHViRab": {
   "title": "Deep House Grooves #16 · Fresbeach",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84251bc1dfe3742a89bd3f2503",
   "tracks": [
    {
     "title": "Something Special",
@@ -7445,6 +7507,7 @@
  },
  "4zLEKeTozfKuKIsdR5VAXl": {
   "title": "Deep House Grooves #14 · Soulbox",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e05d7538f6764390ecd923e8",
   "tracks": [
    {
     "title": "Downed",
@@ -7654,6 +7717,7 @@
  },
  "6J8gBF33tbGGjLFIGv3X1R": {
   "title": "Deep House Grooves #18 · Deeeeper",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ac3b3e9fe14cc96f3af6c8dd",
   "tracks": [
    {
     "title": "Players",
@@ -7899,6 +7963,7 @@
  },
  "2EcyPqxpgURcH70IN3b5Br": {
   "title": "Deep House Grooves #13 · Barbarossa",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84077208bc95dd1b04e1e46307",
   "tracks": [
    {
     "title": "If I Can't Get Down - Mousse T.'s Funky Shizzle Mix",
@@ -8102,6 +8167,7 @@
  },
  "1cfRwrEQ67x0knet21j75k": {
   "title": "Deep House Grooves #12 · Salma",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84fbb10250698335c5dbb3f53b",
   "tracks": [
    {
     "title": "I Believe In Miracles - Broken Party Animal Mix",
@@ -8305,6 +8371,7 @@
  },
  "35SbpeCBm535DfHwwj7Gt1": {
   "title": "Deep House Grooves #11 · Tribu",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845c316b27c10d26ea61c55d72",
   "tracks": [
    {
     "title": "What Would Love Do? (Dub)",
@@ -8508,6 +8575,7 @@
  },
  "4fFsvO8aepqbjyCtxYFQ1M": {
   "title": "Deep House Grooves #10 · Natasha",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da844f8d55b937974c507e1af8d2",
   "tracks": [
    {
     "title": "Silent Day - Leeman Brothers Rmx",
@@ -8711,6 +8779,7 @@
  },
  "6SIffTpGz5Iq9cgWdSvxIY": {
   "title": "Deep House Grooves #9 · Morgan's Paradise",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da843e14022ba5bf815a0b829e14",
   "tracks": [
    {
     "title": "Loose Limbs",
@@ -8914,6 +8983,7 @@
  },
  "7oWumMWtAfHJdIKXOR1SW8": {
   "title": "Deep House Grooves #8 · El Roque",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8433c94476f711063e66a99300",
   "tracks": [
    {
     "title": "Solitary Maybe",
@@ -9117,6 +9187,7 @@
  },
  "11no3kCfhPVw5ffyVIT5iY": {
   "title": "Deep House Grooves #7 · Puerta Azul",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84f98d0190168434ba6d7ef821",
   "tracks": [
    {
     "title": "For those who enjoy being alone",
@@ -9320,6 +9391,7 @@
  },
  "14F622qbBhbH9SO8WbJqHr": {
   "title": "Deep House Grooves #6 · Sun G",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ed2a12bc753c3a049103a30d",
   "tracks": [
    {
     "title": "Servants Jaz House",
@@ -9523,6 +9595,7 @@
  },
  "2dwFbe8FsYvlBdsS4Rj4QR": {
   "title": "Deep House Grooves #5 · Punta Coco",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84de927431bbec658877378051",
   "tracks": [
    {
     "title": "The Semimodular Bird of Jazz",
@@ -9726,6 +9799,7 @@
  },
  "1rdT8lnPyU56XYLCfOAYDY": {
   "title": "Deep House Grooves #4 · Magic",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84671bd9af6c6b6d81e018f93e",
   "tracks": [
    {
     "title": "All About You",
@@ -9929,6 +10003,7 @@
  },
  "7I0vsM9VBa4Pi0bxED7xTK": {
   "title": "Deep House Grooves #3 · Nitro",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84fea817b222c7b4d457d5df8b",
   "tracks": [
    {
     "title": "Dreamflower",
@@ -10132,6 +10207,7 @@
  },
  "1OyvbYe4bwpfM95rUCtJOx": {
   "title": "Deep House Grooves #2 · Mystic",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da849d87ef5e549b832db883b60b",
   "tracks": [
    {
     "title": "Bad Lad Ballad",
@@ -10335,6 +10411,7 @@
  },
  "3Qmef0uasWJI1HMuc5epwP": {
   "title": "Deep House Grooves #1 · Jupiter",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da848a1c5b34c16d2c330bd39539",
   "tracks": [
    {
     "title": "Vibe",
@@ -10538,6 +10615,7 @@
  },
  "5PBItOQmtxBZtAHoXDeUCS": {
   "title": "GG All Stars #4 · Top 20 Key Themes",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0240084811b4ec36e495293957ab67616d00001e025914c9329f2937e25e8b724bab67616d00001e0272cf9390a5fec7278ffbff9dab67616d00001e02b998c0b728ab3b327d191261",
   "tracks": [
    {
     "title": "Waves",
@@ -10663,6 +10741,7 @@
  },
  "2xFAov5bYhxepXnAB1RV5x": {
   "title": "GG All Stars #3",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e026fa54ecbe681c82aefedc175ab67616d00001e027baac679039b0b6eb5d0afb0ab67616d00001e027bd6b720b15a53db9997df09ab67616d00001e0282589576bc9bb28702f6316a",
   "tracks": [
    {
     "title": "Daytime",
@@ -10884,6 +10963,7 @@
  },
  "4jDzuLnRR8wnmqIl7G8ztp": {
   "title": "GG All Stars #2",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e022bef0d6a56798fa222cd59b5ab67616d00001e0240084811b4ec36e495293957ab67616d00001e0248e5d58030b466011f59bb3dab67616d00001e0272cf9390a5fec7278ffbff9d",
   "tracks": [
    {
     "title": "Rise",
@@ -10949,6 +11029,7 @@
  },
  "6cpwdpKfso1jiglEuSjwbF": {
   "title": "GG All Stars n.1",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0240cea769a16cc65b83094afcab67616d00001e02678126a9eb431cc436468517ab67616d00001e02b512671b45b10d699b3f5a67ab67616d00001e02ba8995b485ac05a36a57bb20",
   "tracks": [
    {
     "title": "San Juan Sunset",
@@ -11206,6 +11287,7 @@
  },
  "7igBStYKTbT1h3Enyf2EvQ": {
   "title": "Funky Dance 2",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e023c9065f22fdeda8e1525c469ab67616d00001e0278a637a5cd378629c6334e36ab67616d00001e02ba8995b485ac05a36a57bb20ab67616d00001e02bcae489ac593de44bd9bda54",
   "tracks": [
    {
     "title": "Sun Goddess (feat. Ramsey Lewis)",
@@ -11397,6 +11479,7 @@
  },
  "3b6imXdWjfjOmh4u1W1zKD": {
   "title": "Deep James Brown Grooves",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e020d4a451b9320ab4543339425ab67616d00001e02186d5b1a39027ebe2fd569afab67616d00001e02cef82dc1b7fc24ffec550e9eab67616d00001e02d76117186d0ad2b607e9fe3b",
   "tracks": [
    {
     "title": "Get On The Good Foot, Pt. 1 - Single Version",
@@ -11523,11 +11606,30 @@
     "artists": "James Brown & The Famous Flames",
     "seconds": 166,
     "id": "3wPd4lMZgTW1n8fuzB7sNP"
+   },
+   {
+    "title": "Give It Up Or Turnit A Loose",
+    "artists": "James Brown, The J.B.'s",
+    "seconds": 370,
+    "id": "01MPguc1PHQc7Lu5EvNe5E"
+   },
+   {
+    "title": "Funky Drummer - Pt. 1 & 2",
+    "artists": "James Brown",
+    "seconds": 554,
+    "id": "3aKAWpT1cacBXiGK2Xbb0W"
+   },
+   {
+    "title": "Hot Pants Road",
+    "artists": "James Brown",
+    "seconds": 186,
+    "id": "2CRM2fTUscEvspOfe5S7Eg"
    }
   ]
  },
  "7lcj4k2h2KcYzuWRHabEbO": {
   "title": "Funky Dance",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0249c75fa3e440ca4aa5a53440ab67616d00001e0252016cf8c9b4dcb6b8205ed1ab67616d00001e028bfdbaf3222da8c2a9064014ab67616d00001e029e39b5659ca0913dc49b6b29",
   "tracks": [
    {
     "title": "Number One - 12\" Version",
@@ -11936,11 +12038,18 @@
     "artists": "The Three Degrees",
     "seconds": 224,
     "id": "50wtPW7qTqRCi78OxVn2ep"
+   },
+   {
+    "title": "Get Ready for the Get Down - Re-Edit",
+    "artists": "Mad Funk",
+    "seconds": 365,
+    "id": "4PhTHugdEOR7zKgyEkc25K"
    }
   ]
  },
  "0anF9frUU8GBO2eILbcDj2": {
   "title": "Deep Funk by Robin Good",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0219738d83b4169c233fad51edab67616d00001e0224a0967647d6bf2ddb751241ab67616d00001e023d1b78140164cfb9e145730dab67616d00001e0240c5d06211033308fb2c536a",
   "tracks": [
    {
     "title": "Aqua Lung",
@@ -12085,11 +12194,18 @@
     "artists": "DONT BLINK",
     "seconds": 221,
     "id": "3qFBnRpKqvyTD9pGWMBROc"
+   },
+   {
+    "title": "Little L - Dave Lee Disco Reblend",
+    "artists": "Jamiroquai, Dave 'Love' Lee",
+    "seconds": 430,
+    "id": "4Oj81LU2q8AZN314hPXgs6"
    }
   ]
  },
  "5S9dxd7qZkYGpxD21ZcdWZ": {
   "title": "Tabasco Chillout · Summer End",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0205adf7a25e3a6c92e6ba3301ab67616d00001e024f4c77f2d880af58ab70ad8aab67616d00001e0294676ce6aa5288318b4ca52aab67616d00001e02b6cbd37ed8c51c32a5b56c4b",
   "tracks": [
    {
     "title": "Your Love -- So Good I Can Taste It",
@@ -12371,6 +12487,7 @@
  },
  "2MbbMPRxMRpjR3pBm98hdo": {
   "title": "Tabasco Chillout #7 · Shining Crystals",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847131ae9ea57b99e9089820d7",
   "tracks": [
    {
     "title": "Surf Wave",
@@ -12520,6 +12637,7 @@
  },
  "0KV7zwHsZz706huOizwiiD": {
   "title": "Tabasco Chillout #6 · Cocktail",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84585b6e532fc8f8a51685b771",
   "tracks": [
    {
     "title": "Oh Love, Well We Finally Made It",
@@ -12723,6 +12841,7 @@
  },
  "3XqUmDEx1pHqIwZUeNZfpl": {
   "title": "Tabasco Chillout #5 · Deep Chill",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8465f677df0766a5290491915f",
   "tracks": [
    {
     "title": "Love Vibration",
@@ -12926,6 +13045,7 @@
  },
  "1DKDYEKFffG2k9BDNGpCMg": {
   "title": "Tabasco Chillout #4 · Ocean",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da841aadbf66406a5d3acf6cc506",
   "tracks": [
    {
     "title": "L.A. NIGHT",
@@ -13069,6 +13189,7 @@
  },
  "4yftENFCNebVPgJqwaifDe": {
   "title": "Tabasco Chillout #3 · Flamingo Flashback",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84fbf660d1a866300bb97f3e2c",
   "tracks": [
    {
     "title": "Beijo (Interlude)",
@@ -13350,6 +13471,7 @@
  },
  "3IT8H2X9c8uN54vwdWISwi": {
   "title": "Tabasco Chillout #2 · The Dream",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e610175204005c2d35b2d42f",
   "tracks": [
    {
     "title": "So Many Colours",
@@ -13529,6 +13651,7 @@
  },
  "77I2UCEc4owrBLvWDi5RAP": {
   "title": "Tabasco Chillout #1 · Sun Rays",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e630c5ad8751c4c3def635dc",
   "tracks": [
    {
     "title": "Melrose Avenue",
@@ -13708,6 +13831,7 @@
  },
  "1FmHrHG24vSkkcZNcdFNqr": {
   "title": "GG All Stars · Keyboard & Percussion Tracks",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0243de053454d61b46c757aae4ab67616d00001e0256cc85e7683391747524cef7ab67616d00001e025914c9329f2937e25e8b724bab67616d00001e026ff8faf98cca4e118ea978b4",
   "tracks": [
    {
     "title": "Viva Paris",
@@ -13755,6 +13879,7 @@
  },
  "6UC25yiE76nUKseS4w2Hze": {
   "title": "GG All Stars · Violin Tracks",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e0213d70a246d4adfa1c5a182f4ab67616d00001e026ff8faf98cca4e118ea978b4ab67616d00001e02734c40fa3bd9f44d77da1df8ab67616d00001e02f91362a02518becdd85311bd",
   "tracks": [
    {
     "title": "No Strings Attached",
@@ -13802,6 +13927,7 @@
  },
  "25uB75rEntIwbgUAkJVkUb": {
   "title": "GG All Stars · Guitar & Vocals / Rap",
+  "cover": "https://mosaic.scdn.co/640/ab67616d00001e022c5946dfc769b57f7f572291ab67616d00001e025944afe88dc7fc33773802e7ab67616d00001e027bd6b720b15a53db9997df09ab67616d00001e0299fbffb8444475240f00e314",
   "tracks": [
    {
     "title": "Swt Luv",
