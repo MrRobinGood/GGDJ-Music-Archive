@@ -6,6 +6,17 @@
 <title>My crate · GG-DJ Music Archive · Robin Good</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="The DJ sets, playlists and tracks you kept from GG DJ's music archive.">
+<meta property="og:title" content="My crate · GG-DJ Music Archive · Robin Good">
+<meta property="og:url" content="https://robingood.com/music/my-crate/">
+<meta property="og:description" content="The DJ sets, playlists and tracks you kept from GG DJ&#x27;s music archive.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Robin Good">
+<meta property="og:image" content="https://robingood.com/music/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GG-DJ Music Archive by Robin Good: the words Music Archive beside a black record with a GG DJ label">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://robingood.com/music/assets/og-image.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -78,7 +89,7 @@ footer{border-top:1px solid #DDD5C8;margin-top:48px;padding:20px 0 40px;font:500
 (function(){
 const C=window.Crate, esc=C.esc, app=document.getElementById('app');
 const KINDS=[['set','DJ SETS'],['trk','TRACKS FROM MY SETS'],['pl','PLAYLISTS'],['lt','LISTENER TRACKS']];
-const FOOT='<footer><span>GG-DJ Music Archive · Robin Good · Version 0.52</span><span>Your crate lives in this browser only.</span></footer>';
+const FOOT='<footer><span>GG-DJ Music Archive · Robin Good · Version 0.53</span><span>Your crate lives in this browser only.</span></footer>';
 const link=x=>x.k==='set'?'../sets/#s-'+x.id:x.k==='trk'?'../sets/#s-'+x.id:x.k==='pl'?'../#p-'+x.id:'../listeners-tracks/#t-'+x.id;
 const kindWord={set:'DJ set',trk:'Track',pl:'Playlist',lt:'Listener track'};
 

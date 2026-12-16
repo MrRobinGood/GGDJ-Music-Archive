@@ -40,7 +40,7 @@ Set up on 1 December 2026.
   Since 1 Dec 2026 it holds a full copy of robingood.com/music (every page, set photos and videos, posters, track lists, published listener tracks, full-size covers) in docs/, and a copy of this folder in "Music Archive folder/".
   Every Wednesday GitHub copies whatever changed on robingood.com/music. It uses music/backup-files.txt, a list of files that "Deploy to Pair" writes each time.
   Kept off GitHub on purpose: the DJ set recordings (too big), the listener submissions (other people's names and messages), the mailbox code and the deploy script (server and email details).
-  This folder is not on the website, so GitHub can't fetch it by itself. Ask Claude to upload it again after big changes.
+  This folder goes to GitHub by itself too: every "Deploy to Pair" sends a zip of it (without the private parts) to robingood.com, and the Wednesday job unpacks it on GitHub. Nothing to remember.
 
 ## How to open the site files
 

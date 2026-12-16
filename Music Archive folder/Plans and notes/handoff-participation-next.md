@@ -37,9 +37,9 @@ Robin picked from canvas https://claude.ai/artifact/6hvWVofo6T9rT2NkFE6Um8: 2 (f
 
 - Plain, short sentences, small words. No long dashes, no semicolons, no "it's not X, it's Y". Never "move" for a step or "land" for an idea working.
 - Visual work: several rough options first, he picks and mixes. He said "one thing at a time".
-- Every upgrade: bump version (music 0.50 next, home 1.159 next), copies of previous pages in Dropbox/RobinGood.com/Music Archive/Design history/, CHANGELOG.md entry, Robin deploys.
+- Every upgrade: bump version (music 0.51 next, home 1.159 next), copies of previous pages in Dropbox/RobinGood.com/Music Archive/Design history/, CHANGELOG.md entry, Robin deploys.
 - Live site files stay in Dropbox/RobinGood.com/Site for Pair 2026-09-20/robingood-com/ (the deploy uploads that folder). Everything else for the music project (design history, notes, working files, listener backup) goes in Dropbox/RobinGood.com/Music Archive/. Read its START HERE.md.
-- 1 Dec 2026: 0.49 (phone fix for set pages) built, not yet deployed. GitHub twin only holds the Spotify page from 26 Nov.
+- 1 Dec 2026: 0.49 deployed. 0.50 (round buttons on set cards line up, drawn + and tick in crate.js) built, waiting for Robin's deploy. GitHub twin now holds everything, updated every Wednesday from backup-files.txt and music/backup/music-archive-folder.zip (both made by Deploy to Pair).
 
 ## Lessons
 

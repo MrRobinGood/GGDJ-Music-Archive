@@ -11,6 +11,14 @@
 <meta property="og:title" content="GG-DJ Music Archive · Robin Good">
 <meta property="og:url" content="https://robingood.com/music/">
 <meta property="og:description" content="Deep house, funk, disco, chillout and more. All the Spotify playlists made by GG DJ.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Robin Good">
+<meta property="og:image" content="https://robingood.com/music/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GG-DJ Music Archive by Robin Good: the words Music Archive beside a black record with a GG DJ label">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://robingood.com/music/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script src="assets/crate.js?v=0.50"></script>
@@ -425,7 +433,7 @@ function home() {
     '<div class="crates"><div class="wrap"><h2>Playlist series</h2><p class="sub">Each row is one series, in the order I made them. Slide sideways to see them all.</p>' + shelves + '</div></div>' +
     '<div class="wrap"><section id="all"><div class="listhead"><h2>All ' + D.length + ' playlists</h2><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><a class="btn" href="#list">See them as a list</a><span class="meta">newest first</span></div></div>' +
     '<div class="grid">' + [...D].sort(byDate).map(card).join('') + '</div>' +
-    '</section><footer><span>GG-DJ Music Archive · Robin Good · Version 0.59</span><span>Every cover opens its playlist page, where you can play it.</span></footer></div>';
+    '</section><footer><span>GG-DJ Music Archive · Robin Good · Version 0.60</span><span>Every cover opens its playlist page, where you can play it.</span></footer></div>';
   const qi = document.getElementById('q');
   qi.addEventListener('input', e => { state.q = e.target.value; const pos = e.target.selectionStart; home(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); });
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { state.tab = b.dataset.t; state.sel = null; home(); });
@@ -485,7 +493,7 @@ function page(id) {
     '<div id="pt"></div></div></div>' +
     ((AR.pl[p.id] || []).length ? '<h2>Artists in this one</h2><div class="arts">' + AR.pl[p.id].map(a => { const n = (AR.map[a] || [p.id]).length; return n > 1 ? '<a href="#a-' + encodeURIComponent(a) + '"><b>' + esc(a) + '</b><span class="meta">also in ' + (n - 1) + (n === 2 ? ' other playlist' : ' other playlists') + '</span></a>' : '<span><b>' + esc(a) + '</b><span class="meta">only here</span></span>'; }).join('') + '</div>' : '') +
     '<p class="invite"><b>Got a cool track you\'d like me to hear?</b> <a href="listeners-tracks/?from=' + encodeURIComponent('playlist: ' + p.title) + '#send">Send me a link.</a> I\'ll check it out, and if I like it, it shows up within 24 hours on <a href="listeners-tracks/">Listener tracks</a>.</p>' +
-    '<h2>If you like this one</h2><div class="near">' + near.map(x => '<a href="#p-' + esc(x.id) + '">' + cover(x) + '<span class="ttl" style="font-size:13px">' + esc(x.title) + '</span><span class="meta">' + esc(x.style) + '</span></a>').join('') + '</div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.59</span></footer></div></div>';
+    '<h2>If you like this one</h2><div class="near">' + near.map(x => '<a href="#p-' + esc(x.id) + '">' + cover(x) + '<span class="ttl" style="font-size:13px">' + esc(x.title) + '</span><span class="meta">' + esc(x.style) + '</span></a>').join('') + '</div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.60</span></footer></div></div>';
   document.getElementById('sur').onclick = () => { const r = D[Math.floor(Math.random() * D.length)]; location.hash = 'p-' + r.id; };
   document.getElementById('pt-all').onclick = () => TS.play(p.id, p.id, p.title, 'playlist');
   PT.show(p);
@@ -498,7 +506,7 @@ function listPage() {
   app.innerHTML = BAR + '<div class="wrap"><header class="top"><a href="#" class="sans" style="font-weight:700;text-decoration:none">← Back to the archive</a><h1 style="margin-top:18px">All ' + D.length + ' playlists in one table</h1><p class="intro">Click a column name to sort.</p></header>' +
     '<div class="tbox"><table><thead><tr><th class="thumb"></th>' + C.map(([k, l]) => '<th><button data-s="' + k + '"' + (state.sortBy === k ? ' aria-sort="' + (state.dir > 0 ? 'ascending' : 'descending') + '"' : '') + '>' + l + (state.sortBy === k ? (state.dir > 0 ? ' ↑' : ' ↓') : '') + '</button></th>').join('') + '</tr></thead><tbody>' +
     rows.map(p => '<tr><td><div class="thumb">' + cover(p) + '</div></td><td><a href="#p-' + esc(p.id) + '">' + esc(p.title) + '</a></td><td>' + esc(p.style) + '</td><td>' + esc(p.series) + '</td><td>' + esc(p.place) + '</td><td class="n">' + esc(p.date) + '</td><td class="n">' + p.songs + '</td><td class="n">' + p.saves + '</td></tr>').join('') +
-    '</tbody></table></div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.59</span></footer></div>';
+    '</tbody></table></div><footer><span>GG-DJ Music Archive · Robin Good · Version 0.60</span></footer></div>';
   app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { const k = b.dataset.s; state.dir = state.sortBy === k ? -state.dir : (['title', 'style', 'series', 'place'].includes(k) ? 1 : -1); state.sortBy = k; listPage(); });
   window.scrollTo(0, 0);
 }

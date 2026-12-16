@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recorded DJ sets · GG-DJ Music Archive · Robin Good</title>
 <meta name="description" content="Live DJ sets recorded by GG DJ (Robin Good) in Holbox, Mexico, with full track lists.">
+<meta property="og:title" content="Recorded DJ sets · GG-DJ Music Archive · Robin Good">
+<meta property="og:url" content="https://robingood.com/music/sets/">
+<meta property="og:description" content="Live DJ sets recorded by GG DJ (Robin Good) in Holbox, Mexico, with full track lists.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Robin Good">
+<meta property="og:image" content="https://robingood.com/music/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GG-DJ Music Archive by Robin Good: the words Music Archive beside a black record with a GG DJ label">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://robingood.com/music/assets/og-image.png">
 <link rel="canonical" href="https://robingood.com/music/sets/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -296,7 +307,7 @@ const hm=s=>Math.floor(s/3600)+'h'+String(Math.floor(s%3600/60)).padStart(2,'0')
 const mt=s=>{const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+x:m+':'+x;};
 const pimg=s=>s.poster?'posters/'+s.id.normalize('NFKD').replace(/[\u0300-\u036f]/g,'')+'.jpg':s.cover;
 const BAR='<div class="sitebar"><div class="wrap"><a href="https://robingood.com/" aria-label="Robin Good homepage"><img src="../assets/wordmark.svg" alt="Robin Good"></a><nav aria-label="Main navigation"><a href="https://robingood.com/key-ideas/">Key Ideas</a><a href="https://robingood.com/interviews-talks-presentations/">Interviews &amp; Presentations</a><a href="https://robingood.com/tools/">Tools</a><a href="../" aria-current="page">Music</a><a href="https://robingood.com/it/podcast/">Podcast</a></nav></div></div>';
-const FOOT='<footer><span>GG-DJ Music Archive · Robin Good · Version 0.52</span><span>Recorded live. Played through Mixcloud.</span></footer>';
+const FOOT='<footer><span>GG-DJ Music Archive · Robin Good · Version 0.53</span><span>Recorded live. Played through Mixcloud.</span></footer>';
 const IPLAY='<svg viewBox=\'0 0 24 24\' aria-hidden=\'true\'><path d=\'M8 5.5v13l10.5-6.5z\'/></svg>',IPAUSE='<svg viewBox=\'0 0 24 24\' aria-hidden=\'true\'><path d=\'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z\'/></svg>';
 const FLAG='<svg viewBox=\'0 0 12 12\' aria-hidden=\'true\'><path d=\'M2 1v10M2 1h7l-2 2.5L9 6H2\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'/></svg>';
 const VEN=['Salma','La Puerta Azul','Tribu'];

@@ -73,11 +73,11 @@ Canvas with all rounds: claude.ai/artifact/LvBishTZicosfbtGAfzDm2
   - music-archive-v1.zip (the first version)
   - music-archive/index-before-artists.html (the page before the artist change)
   - music-archive/patch_artists.py and artists.json (what made the artist change)
-- **Safe twin on GitHub:** github.com/MrRobinGood/GGDJ-Music-Archive, live at mrrobingood.github.io/GGDJ-Music-Archive/. Two monthly jobs run there:
+- **Safe twin on GitHub:** github.com/MrRobinGood/GGDJ-Music-Archive, live at mrrobingood.github.io/GGDJ-Music-Archive/. Two jobs run there:
   - **Every Wednesday:** it copies what changed on robingood.com/music into docs/, saves full-size covers, and asks web.archive.org to keep a copy of the main music pages.
   - **On the 2nd:** it saves every playlist's track list from Spotify into docs/tracks.json. It needs no Spotify account.
   - Both jobs can be started by hand from the Actions tab.
-  - Since 1 Dec 2026 the copy job runs every Wednesday and copies every file named in robingood.com/music/backup-files.txt (written by Deploy to Pair), plus data/published.json and data/plays.json. It never deletes. The repo also holds "Music Archive folder/" (the Dropbox project folder, without listener submissions, old api code or the deploy script), uploaded by Claude by hand.
+  - Since 1 Dec 2026 the copy job runs every Wednesday and copies every file named in robingood.com/music/backup-files.txt (written by Deploy to Pair), plus data/published.json and data/plays.json. It never deletes. The repo also holds "Music Archive folder/" (the Dropbox project folder, without listener submissions, old api code or the deploy script copy). Deploy to Pair zips it to music/backup/music-archive-folder.zip on Pair (noindex), and the weekly job unpacks it.
 - **Podcast archive:** it stays on GitHub. A robingood.com/podcast copy is not done.
 
 ## Decided
