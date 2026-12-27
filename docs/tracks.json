@@ -1111,7 +1111,7 @@
  },
  "0O7HGVEflk0LRCEJKDdETj": {
   "title": "Tribu 38 · GG All Stars (Dec 29 2023)",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84508847265d955e97345e69c6",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84508847265d955e97345e69c6",
   "tracks": [
    {
     "title": "Money - Original Mix",
@@ -1771,7 +1771,7 @@
  },
  "4DeaZ56MxiDFsgHOIHQmsR": {
   "title": "AZ-3 Soulful House",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8422ebc07e8a55f18fed21cf88",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8422ebc07e8a55f18fed21cf88",
   "tracks": [
    {
     "title": "Shades of Division",
@@ -2503,7 +2503,7 @@
  },
  "53HoUJgvsauYoykw4lZ9GY": {
   "title": "Funky Disco Banger",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da849f897329be82cd6e30f764f6",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da849f897329be82cd6e30f764f6",
   "tracks": [
    {
     "title": "Getaway",
@@ -3109,7 +3109,7 @@
  },
  "46zB5yB9rJZuSiR1zCUl1I": {
   "title": "Spring End · Beach House DJ Set",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847fa24804f866856797ab7331",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847fa24804f866856797ab7331",
   "tracks": [
    {
     "title": "Maybe in May - The Reflex Revision",
@@ -3949,7 +3949,7 @@
  },
  "5PWZnxyiCc6HYPN50gS25K": {
   "title": "Nu-Disco Dance #01",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840cda75be82ca04b0a2cf3689",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840cda75be82ca04b0a2cf3689",
   "tracks": [
    {
     "title": "1970 - Club Mix",
@@ -5263,8 +5263,62 @@
  },
  "2Hu9U6oHjZjnvI2Y0DXHSt": {
   "title": "Philly Grooves",
-  "cover": "https://mosaic.scdn.co/640/ab67616d00001e023db00ab050456d28ccd87478ab67616d00001e027afd272e8496723a295239c3ab67616d00001e029d5efc23455ec2ea91694612ab67616d00001e02c129b7e46bb0d8b054dae51f",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8450abe7ca70a261beef4b9c89",
   "tracks": [
+   {
+    "title": "Mysteries of the World",
+    "artists": "MFSB",
+    "seconds": 330,
+    "id": "5WYzouzEJIKk0QJjNsiVue"
+   },
+   {
+    "title": "My Mood",
+    "artists": "MFSB",
+    "seconds": 251,
+    "id": "6MdCS3louSciZtWoE9tfVI"
+   },
+   {
+    "title": "Dance A Little Bit Closer (12\" Version)",
+    "artists": "The Salsoul Orchestra",
+    "seconds": 379,
+    "id": "5fk3ZlbRLoNRJ6TOivs4LO"
+   },
+   {
+    "title": "Free Love",
+    "artists": "Jean Carn",
+    "seconds": 245,
+    "id": "0U8jLRW0P9yATYLXiqEJlF"
+   },
+   {
+    "title": "Love Is the Message (feat. The Three Degrees)",
+    "artists": "MFSB, The Three Degrees",
+    "seconds": 396,
+    "id": "7jPcmkRtO3BPBEAA9Q58AN"
+   },
+   {
+    "title": "You Gonna Make Me Love Somebody Else",
+    "artists": "The Jones Girls",
+    "seconds": 271,
+    "id": "7MRCd5tmZ2iURu4elcBsuH"
+   },
+   {
+    "title": "The Love I Lost (feat. Teddy Pendergrass)",
+    "artists": "Harold Melvin & The Blue Notes, Teddy Pendergrass",
+    "seconds": 385,
+    "id": "4mumFsUDQXpQts1Y7Zjw5H"
+   },
+   {
+    "title": "Back Stabbers",
+    "artists": "MFSB",
+    "seconds": 391,
+    "id": "5z4nkvS22pizYlLRsTRTka"
+   },
+   {
+    "title": "Ritzy Mambo - Original Single Version",
+    "artists": "The Salsoul Orchestra",
+    "seconds": 184,
+    "id": "7KoRbPITeWk7J4e9SNlNQb"
+   },
    {
     "title": "Gymnastics",
     "artists": "HNNY",
@@ -5272,10 +5326,40 @@
     "id": "1NEBtSenjGD5NZyGuMMzOx"
    },
    {
+    "title": "Love Is the Message (feat. The Three Degrees) - Love Groove Bonus",
+    "artists": "MFSB, The Three Degrees",
+    "seconds": 314,
+    "id": "3rwrt4Ks6N6EWIfjfIfLAP"
+   },
+   {
+    "title": "Bourgie Bourgie",
+    "artists": "Ashford & Simpson",
+    "seconds": 371,
+    "id": "5HWC7grSWGOpHqfnse3b5X"
+   },
+   {
+    "title": "Run Away",
+    "artists": "The Salsoul Orchestra",
+    "seconds": 285,
+    "id": "6y4oZwYYjfm2Ub5kfAa46X"
+   },
+   {
     "title": "Stay Here Forever",
     "artists": "Tilman",
     "seconds": 373,
     "id": "2SXo8FIMf6HOjfyAXVY7JG"
+   },
+   {
+    "title": "Family Affair (feat. Leon Huff)",
+    "artists": "MFSB, Leon Huff",
+    "seconds": 261,
+    "id": "12NytGC3wmR9y5STK4iY0r"
+   },
+   {
+    "title": "Ooh I Love It (Love Break)",
+    "artists": "The Salsoul Orchestra",
+    "seconds": 467,
+    "id": "37I286c3RGXqLnlGSuIXi1"
    },
    {
     "title": "Chicago Bus Stop",
@@ -5290,34 +5374,16 @@
     "id": "5w23eYaDFKvK7RUTjkwQ56"
    },
    {
-    "title": "Ten Percent",
-    "artists": "Double Exposure",
-    "seconds": 428,
-    "id": "70i7DCHS1iTTZvDP8vUlXC"
-   },
-   {
-    "title": "The Love I Lost (feat. Teddy Pendergrass)",
-    "artists": "Harold Melvin & The Blue Notes, Teddy Pendergrass",
-    "seconds": 385,
-    "id": "4mumFsUDQXpQts1Y7Zjw5H"
-   },
-   {
-    "title": "T.S.O.P. (The Sound of Philadelphia) (feat. The Three Degrees)",
-    "artists": "MFSB, The Three Degrees",
-    "seconds": 222,
-    "id": "7kllQQPam6HumbUCIPSvHJ"
-   },
-   {
     "title": "Sexy",
     "artists": "MFSB",
     "seconds": 216,
     "id": "1SccNxmu6XQ2cYZDvWWEXR"
    },
    {
-    "title": "Love Is the Message (feat. The Three Degrees)",
-    "artists": "MFSB, The Three Degrees",
-    "seconds": 396,
-    "id": "7jPcmkRtO3BPBEAA9Q58AN"
+    "title": "Ten Percent",
+    "artists": "Double Exposure",
+    "seconds": 428,
+    "id": "70i7DCHS1iTTZvDP8vUlXC"
    },
    {
     "title": "K-Jee - From the \"Saturday Night Fever\" Soundtrack",
@@ -5326,22 +5392,10 @@
     "id": "2HIitd3okfD9W0SJhin2dH"
    },
    {
-    "title": "Nice and Nasty",
-    "artists": "The Salsoul Orchestra",
-    "seconds": 288,
-    "id": "0PqVDOUVXYIbyWqfvGZoSh"
-   },
-   {
-    "title": "Bad Luck (feat. Teddy Pendergrass)",
-    "artists": "Harold Melvin & The Blue Notes, Teddy Pendergrass",
-    "seconds": 386,
-    "id": "5XTeeHxsfAe2kC3oFZzgas"
-   },
-   {
-    "title": "Bourgie Bourgie",
-    "artists": "Ashford & Simpson",
-    "seconds": 371,
-    "id": "5HWC7grSWGOpHqfnse3b5X"
+    "title": "T.S.O.P. (The Sound of Philadelphia) (feat. The Three Degrees)",
+    "artists": "MFSB, The Three Degrees",
+    "seconds": 222,
+    "id": "7kllQQPam6HumbUCIPSvHJ"
    },
    {
     "title": "Message In Our Music",
@@ -5350,22 +5404,76 @@
     "id": "1lYCmnucH0yo2XGzd2h57r"
    },
    {
-    "title": "Back Stabbers",
-    "artists": "MFSB",
-    "seconds": 391,
-    "id": "5z4nkvS22pizYlLRsTRTka"
+    "title": "Bad Luck (feat. Teddy Pendergrass)",
+    "artists": "Harold Melvin & The Blue Notes, Teddy Pendergrass",
+    "seconds": 386,
+    "id": "5XTeeHxsfAe2kC3oFZzgas"
+   },
+   {
+    "title": "Nice and Nasty",
+    "artists": "The Salsoul Orchestra",
+    "seconds": 288,
+    "id": "0PqVDOUVXYIbyWqfvGZoSh"
    },
    {
     "title": "Are You Ready",
     "artists": "Mason, The Masonettes",
     "seconds": 204,
     "id": "64hPYLrQxGu3Z2MzuVOXUS"
+   },
+   {
+    "title": "I Love Music",
+    "artists": "The O'Jays",
+    "seconds": 413,
+    "id": "222TScMmzaZ0IdkvbLoin2"
+   },
+   {
+    "title": "Salsoul Hustle",
+    "artists": "The Salsoul Orchestra",
+    "seconds": 317,
+    "id": "6wvY7htMJ5f387a4GKoAre"
+   },
+   {
+    "title": "Ask Me",
+    "artists": "Ecstasy, Passion & Pain",
+    "seconds": 243,
+    "id": "0MLeCsnGwBYVzz7cVACbZD"
+   },
+   {
+    "title": "Armed and Extremely Dangerous",
+    "artists": "First Choice",
+    "seconds": 168,
+    "id": "2pjEXS3UQVUMRDGxA1QSI6"
+   },
+   {
+    "title": "Love Has Come Around",
+    "artists": "Donald Byrd",
+    "seconds": 473,
+    "id": "3nnb9aH9ZDvHFGQVTyDoWY"
+   },
+   {
+    "title": "Down To Love Town",
+    "artists": "The Originals",
+    "seconds": 359,
+    "id": "7LsD36exf1dVsSicJQMOKF"
+   },
+   {
+    "title": "Always There - Special 12\" Disco Mix",
+    "artists": "Side Effect",
+    "seconds": 304,
+    "id": "6a0eO3Oq7z0mZHS948zmg3"
+   },
+   {
+    "title": "The Zip",
+    "artists": "MFSB",
+    "seconds": 231,
+    "id": "6VwvhOTEtA8tCxrz4072I6"
    }
   ]
  },
  "3FotsLPMV2dwZLHHTHOIA3": {
   "title": "Deep Jazzy Grooves",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8413b9472039625c38a2b1369c",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8413b9472039625c38a2b1369c",
   "tracks": [
    {
     "title": "Rive Gauche",
@@ -5713,7 +5821,7 @@
  },
  "65ar0XSF3dTeGsPHxubbmc": {
   "title": "Soulful",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846bdd4093b8d2df54acc2365a",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846bdd4093b8d2df54acc2365a",
   "tracks": [
    {
     "title": "Shinjuku Strut",
@@ -5936,12 +6044,18 @@
     "artists": "Stacy Kidd, Michael Henderson",
     "seconds": 375,
     "id": "0IzMco5V6GU7FpoRfpOtwR"
+   },
+   {
+    "title": "Bourgie', Bourgie'",
+    "artists": "Gladys Knight & The Pips",
+    "seconds": 279,
+    "id": "3nyKkvzqkPJHqBBELbDHQD"
    }
   ]
  },
  "3voVnwFzXGrFX75tvXQNzk": {
   "title": "Tabasco Latin Rhythms #1 · Salsero",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da846be2b6b17f9e54b3a37cf0d0",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846be2b6b17f9e54b3a37cf0d0",
   "tracks": [
    {
     "title": "Habriendo El Dominate",
@@ -6932,12 +7046,18 @@
     "artists": "Down To The Bone, Natasha Watts",
     "seconds": 363,
     "id": "1a8cSOa6fEUONTx6Wt6AQp"
+   },
+   {
+    "title": "You See Me",
+    "artists": "Down To The Bone, Guida De Palma",
+    "seconds": 411,
+    "id": "1hS1yTY1qwcvh6dAhue2ro"
    }
   ]
  },
  "1dt9kgK92FBDp82hLsJLAX": {
   "title": "Deep House Grooves #15 · Charcos",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845f7e0bef6887c788de282be5",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845f7e0bef6887c788de282be5",
   "tracks": [
    {
     "title": "Love You So",
@@ -7141,7 +7261,7 @@
  },
  "0sojxKKnk9hthB3xnVURLh": {
   "title": "Deep House Grooves #17 · Phonky DJ",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845b1a916dc089c89f7830778b",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845b1a916dc089c89f7830778b",
   "tracks": [
    {
     "title": "Music of Life",
@@ -7555,7 +7675,7 @@
  },
  "4s7eO9sD5AxoQK1JHViRab": {
   "title": "Deep House Grooves #16 · Fresbeach",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84251bc1dfe3742a89bd3f2503",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84251bc1dfe3742a89bd3f2503",
   "tracks": [
    {
     "title": "Something Special",
@@ -7759,7 +7879,7 @@
  },
  "4zLEKeTozfKuKIsdR5VAXl": {
   "title": "Deep House Grooves #14 · Soulbox",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e05d7538f6764390ecd923e8",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e05d7538f6764390ecd923e8",
   "tracks": [
    {
     "title": "Downed",
@@ -8419,7 +8539,7 @@
  },
  "1cfRwrEQ67x0knet21j75k": {
   "title": "Deep House Grooves #12 · Salma",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84fbb10250698335c5dbb3f53b",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84fbb10250698335c5dbb3f53b",
   "tracks": [
    {
     "title": "I Believe In Miracles - Broken Party Animal Mix",
@@ -8623,7 +8743,7 @@
  },
  "35SbpeCBm535DfHwwj7Gt1": {
   "title": "Deep House Grooves #11 · Tribu",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845c316b27c10d26ea61c55d72",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845c316b27c10d26ea61c55d72",
   "tracks": [
    {
     "title": "What Would Love Do? (Dub)",
@@ -9235,7 +9355,7 @@
  },
  "7oWumMWtAfHJdIKXOR1SW8": {
   "title": "Deep House Grooves #8 · El Roque",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8433c94476f711063e66a99300",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8433c94476f711063e66a99300",
   "tracks": [
    {
     "title": "Solitary Maybe",
@@ -9439,7 +9559,7 @@
  },
  "11no3kCfhPVw5ffyVIT5iY": {
   "title": "Deep House Grooves #7 · Puerta Azul",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84f98d0190168434ba6d7ef821",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84f98d0190168434ba6d7ef821",
   "tracks": [
    {
     "title": "For those who enjoy being alone",
@@ -9643,7 +9763,7 @@
  },
  "14F622qbBhbH9SO8WbJqHr": {
   "title": "Deep House Grooves #6 · Sun G",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ed2a12bc753c3a049103a30d",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ed2a12bc753c3a049103a30d",
   "tracks": [
    {
     "title": "Servants Jaz House",
@@ -9847,7 +9967,7 @@
  },
  "2dwFbe8FsYvlBdsS4Rj4QR": {
   "title": "Deep House Grooves #5 · Punta Coco",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84de927431bbec658877378051",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84de927431bbec658877378051",
   "tracks": [
    {
     "title": "The Semimodular Bird of Jazz",
@@ -10051,7 +10171,7 @@
  },
  "1rdT8lnPyU56XYLCfOAYDY": {
   "title": "Deep House Grooves #4 · Magic",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84671bd9af6c6b6d81e018f93e",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84671bd9af6c6b6d81e018f93e",
   "tracks": [
    {
     "title": "All About You",
@@ -10255,7 +10375,7 @@
  },
  "7I0vsM9VBa4Pi0bxED7xTK": {
   "title": "Deep House Grooves #3 · Nitro",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84fea817b222c7b4d457d5df8b",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84fea817b222c7b4d457d5df8b",
   "tracks": [
    {
     "title": "Dreamflower",
@@ -10663,7 +10783,7 @@
  },
  "3Qmef0uasWJI1HMuc5epwP": {
   "title": "Deep House Grooves #1 · Jupiter",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da848a1c5b34c16d2c330bd39539",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da848a1c5b34c16d2c330bd39539",
   "tracks": [
    {
     "title": "Vibe",
@@ -11726,6 +11846,12 @@
     "artists": "Rose Royce",
     "seconds": 308,
     "id": "0khj0hwCq1S6Sbhit1lvb6"
+   },
+   {
+    "title": "Love Has Come Around",
+    "artists": "Donald Byrd",
+    "seconds": 473,
+    "id": "3nnb9aH9ZDvHFGQVTyDoWY"
    }
   ]
  },
@@ -12745,7 +12871,7 @@
  },
  "2MbbMPRxMRpjR3pBm98hdo": {
   "title": "Tabasco Chillout #7 · Shining Crystals",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847131ae9ea57b99e9089820d7",
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847131ae9ea57b99e9089820d7",
   "tracks": [
    {
     "title": "Surf Wave",
@@ -13447,7 +13573,7 @@
  },
  "4yftENFCNebVPgJqwaifDe": {
   "title": "Tabasco Chillout #3 · Flamingo Flashback",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84fbf660d1a866300bb97f3e2c",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84fbf660d1a866300bb97f3e2c",
   "tracks": [
    {
     "title": "Beijo (Interlude)",
@@ -13729,7 +13855,7 @@
  },
  "3IT8H2X9c8uN54vwdWISwi": {
   "title": "Tabasco Chillout #2 · The Dream",
-  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e610175204005c2d35b2d42f",
+  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e610175204005c2d35b2d42f",
   "tracks": [
    {
     "title": "So Many Colours",
